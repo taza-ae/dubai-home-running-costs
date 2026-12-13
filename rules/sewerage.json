@@ -1,0 +1,76 @@
+{
+  "topic": "sewerage",
+  "title": "Sewerage fee (Dubai Municipality, collected on the DEWA bill)",
+  "about": "A fee per gallon of water used, set by decree and collected by DEWA for Dubai Municipality. Decree No. 47 of 2024 raises it in three steps: 1.5 fils a gallon in 2025, 2.0 fils in 2026 and 2.8 fils from 2027. Units occupied by UAE nationals are outside the decree.",
+  "rules": [
+    {
+      "id": "dm.sewerage_fee",
+      "title": "Sewerage fee per gallon of water used",
+      "value": {"public_network": 0.01, "private_network_dm": 0.01, "private_network_other": 0.005},
+      "unit": "AED per gallon of water used, by how the unit is connected: to the public sewerage network, to a private network run by Dubai Municipality, or to a private network run by another entity",
+      "applies_to": "the occupant (owner, tenant or usufruct holder) of every real property unit connected to DEWA's water network or to a sewerage network, including special development zones and free zones such as the DIFC; not units occupied by UAE nationals (art. 2)",
+      "effective_from": "2015-03-01",
+      "effective_from_basis": "in force on 1 March 2015 (art. 10)",
+      "effective_to": "2025-01-01",
+      "sources": [{"id": "decree1_2015", "where": "Articles (2), (3), (6) and (10)"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Article 6: DEWA collects the fee in the manner Dubai Municipality sets."
+    },
+    {
+      "id": "dm.sewerage_fee",
+      "title": "Sewerage fee per gallon of water used",
+      "value": {"public_network": 0.015, "private_network_dm": 0.015, "private_network_other": 0.005},
+      "unit": "AED per gallon of water used",
+      "applies_to": "as in Decree No. 1 of 2015, which stays in force apart from the two amended amounts",
+      "effective_from": "2025-01-01",
+      "effective_from_basis": "Decree No. 47 of 2024, art. 1: 1.5 fils from 1 January 2025 to 31 December 2025",
+      "effective_to": "2026-01-01",
+      "sources": [{"id": "decree47_2024", "where": "Article (1)"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Decree 47/2024 amends items 1 and 2 of art. 3 of Decree 1/2015 (public network and private networks run by Dubai Municipality); item 3 (0.5 fils for private networks run by others) is unchanged."
+    },
+    {
+      "id": "dm.sewerage_fee",
+      "title": "Sewerage fee per gallon of water used",
+      "value": {"public_network": 0.02, "private_network_dm": 0.02, "private_network_other": 0.005},
+      "unit": "AED per gallon of water used",
+      "applies_to": "as in Decree No. 1 of 2015",
+      "effective_from": "2026-01-01",
+      "effective_from_basis": "Decree No. 47 of 2024, art. 1: 2.0 fils from 1 January 2026 to 31 December 2026",
+      "effective_to": "2027-01-01",
+      "sources": [{"id": "decree47_2024", "where": "Article (1)"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dm.sewerage_fee",
+      "title": "Sewerage fee per gallon of water used",
+      "value": {"public_network": 0.028, "private_network_dm": 0.028, "private_network_other": 0.005},
+      "unit": "AED per gallon of water used",
+      "applies_to": "as in Decree No. 1 of 2015",
+      "effective_from": "2027-01-01",
+      "effective_from_basis": "Decree No. 47 of 2024, art. 1: 2.8 fils from 1 January 2027, with no end date",
+      "effective_to": null,
+      "sources": [{"id": "decree47_2024", "where": "Article (1)"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Scheduled by decree. The 'checked' date is when we read the decree, before this step started."
+    },
+    {
+      "id": "dm.sewerage_gallon",
+      "title": "Gallons in a cubic metre, for the sewerage fee",
+      "value": 219.969,
+      "unit": "imperial gallons per cubic metre (1 imperial gallon = 4.54609 litres)",
+      "applies_to": "converting DEWA water readings in m³ to the gallons of the sewerage decrees",
+      "effective_from": null,
+      "effective_from_basis": "a definition, not a rule: the decrees say 'gallon'; DEWA measured water in imperial gallons until the March 2025 billing cycle",
+      "effective_to": null,
+      "sources": [{"id": "decree1_2015", "where": "Article (3)"}, {"id": "dewa_m3_news", "where": "whole notice"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "None of the pages we read says how DEWA converts m³ bills into gallons for this fee. At 219.969 gallons a cubic metre the 2026 fee is about AED 4.40 per m³, more than half the price of the first water slab (AED 7.70)."
+    }
+  ]
+}

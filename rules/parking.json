@@ -1,0 +1,74 @@
+{
+  "topic": "parking",
+  "title": "Public parking: zone codes, charging hours and tariffs",
+  "about": "Every paid public parking zone in Dubai has a code such as 365C or 123A, shown on the signs and sent by SMS to pay. The number is the Dubai Municipality community number of the area; the letters are the tariff. Since 4 April 2025, premium zones (letters ending in P) cost more at the morning and evening peaks.",
+  "rules": [
+    {
+      "id": "parkin.zone_code",
+      "title": "What a parking zone code means",
+      "value": {"pattern": "^(\\d{3})([A-Z]{1,2})$", "number": "Dubai Municipality community number", "letters": "tariff zone (A, B, C, D ... ; a final P marks premium)"},
+      "unit": "code format",
+      "applies_to": "public paid parking zones operated by Parkin",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "parkin_zones", "where": "SMS Guide: '<Plate No.> <Zone No.> <Duration>', example 'A00000 123A'"}, {"id": "rta_parking_spaces", "where": "columns community_num and parking_area ('AREA 123' for community 123)"}, {"id": "dm_communities", "where": "COMM_NUM, CNAME_E, CNAME_A"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "No official page states the rule in one sentence. It is read from RTA's own open dataset, which lists every paid parking area as 'AREA n' under the community whose Dubai Municipality number is n (83 of 83 areas), and from Parkin's SMS format, where the zone number comes before the letter. Parkin's zone tables give some letters only for named places (E, I, J, K, L for JLT; Q for International City; N for Al Qouz Ind. Second), so a code like 365N is read as community 365 (Al Qouz Ind. Second) with tariff N."
+    },
+    {
+      "id": "parkin.charging_hours",
+      "title": "Paid hours and peak hours of public parking",
+      "value": {"days": "Monday to Saturday", "paid": ["08:00", "22:00"], "peak": [["08:00", "10:00"], ["16:00", "20:00"]], "non_peak": [["10:00", "16:00"], ["20:00", "22:00"]], "free": "22:00 to 08:00, and all day on Sundays and public holidays"},
+      "unit": "local time",
+      "applies_to": "standard and premium zones; some zones keep other hours (24 hours every day for M, MP, N, V and W; 08:00 to midnight for Q; 08:00 to 23:59 every day for GP in Business Bay): see tables/parking_tariffs.csv",
+      "effective_from": "2025-04-04",
+      "effective_from_basis": "'Effective April 4, 2025, Dubai parking rates will be adjusted to a new variable tariff system'; event tariffs from 17 February 2025",
+      "effective_to": null,
+      "sources": [{"id": "parkin_variable", "where": "What does this mean for you?"}, {"id": "parkin_zones", "where": "Parking Working Timing"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "parkin.premium_peak_hour",
+      "title": "Premium parking at peak hours, first hour",
+      "value": 6,
+      "unit": "AED for the first hour, before VAT (Parkin's zone tables show AED 6.30)",
+      "applies_to": "premium spaces (zone letters ending in P) in Downtown Dubai, Business Bay, Deira, Jumeirah and other high-demand areas, 08:00 to 10:00 and 16:00 to 20:00",
+      "effective_from": "2025-04-04",
+      "effective_from_basis": "start of the variable tariff",
+      "effective_to": null,
+      "sources": [{"id": "parkin_variable", "where": "Premium parking"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "parkin.zone_tariffs",
+      "title": "Fares by zone letter and duration",
+      "value": "tables/parking_tariffs.csv",
+      "unit": "AED per ticket for the duration, non-peak and peak, as Parkin shows them",
+      "applies_to": "31 zone tables on Parkin's 'Parking zones info' page: AP, A, BP, B, CP, C, DP, D, E, F, GP (two areas), G, H, I, J, K, L, M, MP, N, Q, S, T, V, WP, W, X",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "parkin_zones", "where": "Parking zones info"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "The fares on the page are the round tariffs times 1.05 (AED 4 → 4.20, AED 6 → 6.30), so we read them as including 5% VAT; the page's multi-storey table says 'AED 5 + 5% VAT'. Two figures look like typing slips on the page and are kept as shown: zone Q, 4 hours, 12.5 (the pattern gives 12.60) and zone X, 4 hours non-peak, 16.6 (16.80). Only durations listed on the page are in the table; parking_fee() does not guess the others."
+    },
+    {
+      "id": "parkin.sms_charge",
+      "title": "Charge per SMS sent to pay for parking",
+      "value": 0.3,
+      "unit": "AED per SMS (30 fils), charged by the telecom operator on top of the parking fee",
+      "applies_to": "paying by SMS to 7275",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "parkin_zones", "where": "SMS Guide, Important Notes"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    }
+  ]
+}

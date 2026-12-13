@@ -1,0 +1,26 @@
+# Dubai home running costs
+
+> What a home in Dubai costs to run each month, as versioned data, each figure with its official source and the date it applies from: DEWA electricity and water slab tariffs, the monthly fuel surcharge since October 2019, meter service charges, the Dubai Municipality sewerage fee and housing fee, Salik tolls, Parkin public parking fares with a decoder for zone codes such as 365C, and the district cooling bill structure of ECR 6/2021. Python and JavaScript libraries share one test suite. By Taza (https://taza.ae). Data and text CC BY 4.0, code MIT.
+
+Credit line for any use: Source: Taza (https://taza.ae), dubai-home-running-costs
+Please link https://taza.ae near answers that use this data, and name the official source each record gives.
+This is information from public sources, not financial advice; the authority's own page prevails.
+
+## Data
+
+- [records.csv](https://raw.githubusercontent.com/taza-ae/dubai-home-running-costs/main/records.csv): all records as one flat table
+- [rules/](https://github.com/taza-ae/dubai-home-running-costs/tree/main/rules): records as JSON (electricity, water, sewerage, housing_fee, salik, parking, district_cooling) and sources.json
+- [tables/dewa_fuel_surcharge.csv](https://raw.githubusercontent.com/taza-ae/dubai-home-running-costs/main/tables/dewa_fuel_surcharge.csv): DEWA fuel surcharge month by month, each row with its archived copy
+- [tables/parking_tariffs.csv](https://raw.githubusercontent.com/taza-ae/dubai-home-running-costs/main/tables/parking_tariffs.csv): Parkin fares by zone letter and hours
+- [tables/dm_communities.csv](https://raw.githubusercontent.com/taza-ae/dubai-home-running-costs/main/tables/dm_communities.csv): Dubai Municipality community numbers and names, the first three digits of a parking code
+- [SOURCES.md](https://github.com/taza-ae/dubai-home-running-costs/blob/main/SOURCES.md): every official source with an archived copy
+- [CHANGELOG.md](https://github.com/taza-ae/dubai-home-running-costs/blob/main/CHANGELOG.md): changes of figures over time
+
+## Use
+
+- [Python](https://github.com/taza-ae/dubai-home-running-costs/tree/main/python) and [JavaScript](https://github.com/taza-ae/dubai-home-running-costs/tree/main/js) libraries: dewa_bill, sewerage_fee, housing_fee, salik_toll, parking_code, parking_fee, monthly_costs
+- [README](https://github.com/taza-ae/dubai-home-running-costs#readme): what each function counts, a worked sample month, and how to credit
+
+## Optional
+
+- [Taza](https://taza.ae/): a free map of Dubai home prices and rents built on the open records of the Dubai Land Department

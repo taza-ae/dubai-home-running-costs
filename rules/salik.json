@@ -1,0 +1,87 @@
+{
+  "topic": "salik",
+  "title": "Salik road tolls",
+  "about": "Dubai's toll gates have no booths: each crossing is charged to the car's Salik tag. The toll depends on the time and the day: AED 6 at weekday peaks, AED 4 at other times and all of Sunday, free from 1 to 6 am. Since 1 June 2026, 5% VAT is added. Ten gates; two pairs charge once within an hour.",
+  "rules": [
+    {
+      "id": "salik.toll",
+      "title": "Toll per gate crossing, by time and day",
+      "value": {
+        "mon_sat": [
+          {"from": "06:00", "to": "10:00", "band": "peak", "aed": 6},
+          {"from": "10:00", "to": "16:00", "band": "low_peak", "aed": 4},
+          {"from": "16:00", "to": "20:00", "band": "peak", "aed": 6},
+          {"from": "20:00", "to": "01:00", "band": "low_peak", "aed": 4},
+          {"from": "01:00", "to": "06:00", "band": "off_peak", "aed": 0}
+        ],
+        "sunday": [
+          {"from": "06:00", "to": "10:00", "band": "peak", "aed": 4},
+          {"from": "10:00", "to": "16:00", "band": "low_peak", "aed": 4},
+          {"from": "16:00", "to": "20:00", "band": "peak", "aed": 4},
+          {"from": "20:00", "to": "01:00", "band": "low_peak", "aed": 4},
+          {"from": "01:00", "to": "06:00", "band": "off_peak", "aed": 0}
+        ],
+        "ramadan_mon_sat": [
+          {"from": "07:00", "to": "09:00", "band": "low_peak", "aed": 4},
+          {"from": "09:00", "to": "17:00", "band": "peak", "aed": 6},
+          {"from": "17:00", "to": "02:00", "band": "low_peak", "aed": 4},
+          {"from": "02:00", "to": "07:00", "band": "off_peak", "aed": 0}
+        ],
+        "ramadan_sunday": [
+          {"from": "07:00", "to": "09:00", "band": "low_peak", "aed": 4},
+          {"from": "09:00", "to": "17:00", "band": "peak", "aed": 4},
+          {"from": "17:00", "to": "02:00", "band": "low_peak", "aed": 4},
+          {"from": "02:00", "to": "07:00", "band": "off_peak", "aed": 0}
+        ]
+      },
+      "unit": "AED per crossing of one gate, before VAT; 'from' is included, 'to' is not",
+      "applies_to": "every vehicle crossing a Salik gate, electric vehicles included. The Sunday rates do not apply on public holidays and public events that fall on a Sunday.",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked; the page gives no start date",
+      "effective_to": null,
+      "sources": [{"id": "salik_rates", "where": "Variable Toll Rates table"}, {"id": "salik_faq", "where": "Tolls & Charges"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "The page does not say which rates apply on a Sunday that is a public holiday or event day; salik_toll() then uses the Monday-to-Saturday rates. Before VAT the toll at a peak is AED 6, with VAT AED 6.30."
+    },
+    {
+      "id": "salik.vat",
+      "title": "VAT on Salik tolls",
+      "value": 0.05,
+      "unit": "share of the toll",
+      "applies_to": "all toll transactions",
+      "effective_from": "2026-06-01",
+      "effective_from_basis": "'With effect from 1 June 2026, a 5% Value Added Tax (VAT) will apply to all toll transactions'",
+      "effective_to": null,
+      "sources": [{"id": "salik_rates", "where": "note under the table"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "salik.paired_gates",
+      "title": "Gate pairs charged once within an hour",
+      "value": [["Al Mamzar North", "Al Mamzar South"], ["Al Safa North", "Al Safa South"]],
+      "unit": "pairs of gates",
+      "applies_to": "a vehicle that passes both gates of a pair in one direction within one hour pays once, at the rate of its first crossing. Turning back through the gate on the opposite side of the road is charged again. Al Mamzar and the Airport Tunnel are separate gates.",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "salik_faq", "where": "Tolls & Charges: multiple gate crossings, Al Mamzar, Al Safa"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "salik.gates",
+      "title": "Salik toll gates",
+      "value": ["Al Barsha", "Al Garhoud Bridge", "Business Bay Crossing", "Al Maktoum Bridge", "Al Mamzar South", "Al Mamzar North", "Al Safa South", "Al Safa North", "Airport Tunnel", "Jebel Ali"],
+      "unit": "gate names as Salik writes them; positions in tables/salik_gates.csv",
+      "applies_to": "the ten gates on Salik's toll locations page",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked",
+      "effective_to": null,
+      "sources": [{"id": "salik_gates", "where": "Toll Locations list and map"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    }
+  ]
+}

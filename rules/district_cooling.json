@@ -1,0 +1,47 @@
+{
+  "topic": "district_cooling",
+  "title": "District cooling ('chiller'): how a bill is built",
+  "about": "Many Dubai towers are cooled by a district cooling network instead of air-conditioners on DEWA electricity. The charge is set per building and provider, so no single price applies. What is public is the structure: a bill has a capacity part and a consumption part, and every charge must be approved by the Supreme Council of Energy. This repository keeps only that structure, not any provider's price list.",
+  "rules": [
+    {
+      "id": "rsb.district_cooling_tariff_basis",
+      "title": "What a district cooling tariff may be based on",
+      "value": ["contracted cooling capacity", "cooling energy consumed", "any other basis approved by the Regulatory and Supervisory Bureau (RSB)"],
+      "unit": "list",
+      "applies_to": "district cooling services provided to customers in the Emirate of Dubai",
+      "effective_from": null,
+      "effective_from_basis": "Executive Council Resolution No. 6 of 2021, issued on 4 March 2021, in force on its publication in the Official Gazette",
+      "effective_to": null,
+      "sources": [{"id": "ecr6_2021", "where": "Article (11)(a)"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "rsb.district_cooling_bill_items",
+      "title": "What a district cooling bill must show",
+      "value": ["contracted cooling capacity", "contracted cooling capacity unit rate in AED", "volume of consumption", "consumption unit rate in AED", "billing service charges in AED", "any other details set by the RSB"],
+      "unit": "list",
+      "applies_to": "every district cooling bill in Dubai",
+      "effective_from": null,
+      "effective_from_basis": "as above",
+      "effective_to": null,
+      "sources": [{"id": "ecr6_2021", "where": "Article (11)(b)"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "A monthly chiller bill is therefore capacity × capacity rate (a fixed part, paid even when the flat is empty) + consumption × consumption rate + billing charges. Whether the tenant or the owner pays the capacity part depends on the building and the lease ('chiller free' means the landlord pays)."
+    },
+    {
+      "id": "sce.district_cooling_charges",
+      "title": "Charges that need the approval of the Supreme Council of Energy",
+      "value": ["connection charges", "disconnection and reconnection charges", "cooling capacity charges", "consumption tariffs", "meter maintenance tariffs", "surcharge on low chilled water temperature difference (low Delta T)", "surcharge on excess cooling load", "billing service charges"],
+      "unit": "list",
+      "applies_to": "all charges and tariffs proposed by district cooling permit holders, and any change to them; no permit holder may collect a charge the SCE has not approved (art. 12(b))",
+      "effective_from": null,
+      "effective_from_basis": "as above",
+      "effective_to": null,
+      "sources": [{"id": "ecr6_2021", "where": "Article (12)"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    }
+  ]
+}

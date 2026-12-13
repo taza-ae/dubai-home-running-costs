@@ -1,0 +1,96 @@
+{
+  "topic": "electricity",
+  "title": "DEWA electricity: slab tariff, fuel surcharge, meter service charge and VAT",
+  "about": "What the Dubai Electricity and Water Authority charges a home for electricity each month. The slab tariff rises with monthly consumption; the fuel surcharge is added on every kWh and changes with the cost of fuel; a meter service charge is added per meter; 5% VAT applies on top.",
+  "rules": [
+    {
+      "id": "dewa.electricity_slabs",
+      "title": "Electricity slab tariff, residential and commercial",
+      "value": [
+        {"up_to_kwh": 2000, "aed_per_kwh": 0.23},
+        {"up_to_kwh": 4000, "aed_per_kwh": 0.28},
+        {"up_to_kwh": 6000, "aed_per_kwh": 0.32},
+        {"up_to_kwh": null, "aed_per_kwh": 0.38}
+      ],
+      "unit": "AED per kWh, charged band by band on the month's consumption (the first 2,000 kWh at 0.23, the next 2,000 at 0.28, and so on)",
+      "applies_to": "residential and commercial electricity accounts of DEWA (industrial accounts have two slabs: 0.23 up to 10,000 kWh and 0.38 above)",
+      "effective_from": "2011-01-01",
+      "effective_from_basis": "every archived copy of the page since October 2019 shows these four slabs (in fils until 2025: 23, 28, 32, 38); the October 2019 copy dates the tariff decision of the Supreme Council of Energy to 1 January 2011",
+      "effective_to": null,
+      "sources": [{"id": "dewa_slab_tariff", "where": "Electricity Tariff, Residential/Commercial"}, {"id": "dewa_slab_tariff_archive", "where": "copy of 24 October 2019, first paragraph and slab table"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "DEWA's own calculator charges 2,500 kWh as 2,000 × 0.23 + 500 × 0.28 = AED 600.00 before fuel surcharge and VAT (checked by hand on 13 December 2026)."
+    },
+    {
+      "id": "dewa.electricity_fuel_surcharge",
+      "title": "Fuel surcharge on electricity",
+      "value": 0.065,
+      "unit": "AED per kWh (6.5 fils)",
+      "applies_to": "every kWh, on top of the slab tariff",
+      "effective_from": "2019-10-01",
+      "effective_from_basis": "the earliest archived copy of the tariff page (24 October 2019) gives this value for October 2019; the page says a fuel surcharge has applied since 1 January 2011 but older values are not on it",
+      "effective_to": "2021-01-01",
+      "sources": [{"id": "dewa_slab_tariff_archive", "where": "Fuel Surcharge block, copies of October 2019 to October 2020"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Last seen on the copy for October 2020; the next copy is for January 2021. The month of change in between is not on any archived copy. Month by month: tables/dewa_fuel_surcharge.csv."
+    },
+    {
+      "id": "dewa.electricity_fuel_surcharge",
+      "title": "Fuel surcharge on electricity",
+      "value": 0.05,
+      "unit": "AED per kWh (5 fils)",
+      "applies_to": "every kWh, on top of the slab tariff",
+      "effective_from": "2021-01-01",
+      "effective_from_basis": "first archived copy that shows it is labelled January 2021 (no copy for November and December 2020)",
+      "effective_to": "2022-08-01",
+      "sources": [{"id": "dewa_slab_tariff_archive", "where": "Fuel Surcharge block, copies of January 2021 to July 2022"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Last seen for July 2022; the copy for August 2022 shows 6.0 fils."
+    },
+    {
+      "id": "dewa.electricity_fuel_surcharge",
+      "title": "Fuel surcharge on electricity",
+      "value": 0.06,
+      "unit": "AED per kWh (6 fils)",
+      "applies_to": "every kWh, on top of the slab tariff",
+      "effective_from": "2022-08-01",
+      "effective_from_basis": "first archived copy that shows it is labelled August 2022; the copy for July 2022 still shows 5.0 fils",
+      "effective_to": null,
+      "sources": [{"id": "dewa_slab_tariff", "where": "Fuel Surcharge - December 2026"}, {"id": "dewa_slab_tariff_archive", "where": "Fuel Surcharge block, copies of August 2022 to December 2026"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "The surcharge is published month by month. It has been 6 fils (AED 0.060) on every archived month from August 2022 to December 2026. Calculators that still use 6.5 fils show the 2019–2020 value."
+    },
+    {
+      "id": "dewa.electricity_meter_service_charge",
+      "title": "Meter service charge, electricity",
+      "value": {"type_1": 5, "type_2": 6, "type_3": 35},
+      "unit": "AED per meter for each monthly bill, by meter type (the page gives the figures by meter type, without a unit or period)",
+      "applies_to": "each electricity meter; the page does not say which meters are type 1, 2 or 3",
+      "effective_from": "2025-05-23",
+      "effective_from_basis": "in force by this date: the earliest archived copy of the tariff page that lists the charge is of 23 May 2025; the copy of 20 January 2025 does not list it",
+      "effective_to": null,
+      "sources": [{"id": "dewa_slab_tariff", "where": "Electricity Tariff, Meter Service Charge"}, {"id": "dewa_slab_tariff_archive", "where": "copy of 23 May 2025"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "DEWA's tariff calculator leaves this charge out. We read the figures as AED a month because DEWA bills monthly; the page itself does not say so. dewa_bill() adds it only when asked (include_meter_charges=True), using type 1 unless told otherwise."
+    },
+    {
+      "id": "dewa.vat",
+      "title": "VAT on DEWA electricity and water charges",
+      "value": 0.05,
+      "unit": "share of the slab, fuel surcharge and meter charges",
+      "applies_to": "electricity and water charges on the DEWA bill",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked ('Note: 5% VAT is applicable on these tariffs'); UAE VAT began on 1 January 2018",
+      "effective_to": null,
+      "sources": [{"id": "dewa_slab_tariff", "where": "note under each tariff table"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "DEWA's calculator works out VAT separately for electricity and for water, each rounded to fils (half up)."
+    }
+  ]
+}

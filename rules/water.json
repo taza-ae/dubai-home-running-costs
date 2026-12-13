@@ -1,0 +1,116 @@
+{
+  "topic": "water",
+  "title": "DEWA water: slab tariff, fuel surcharge and meter service charge",
+  "about": "What DEWA charges a home for water each month. Since the March 2025 billing cycle water is measured and priced in cubic metres; before that, in imperial gallons. The price per unit of water did not change with the unit: AED 0.035 a gallon is AED 7.70 a cubic metre (one cubic metre is about 220 imperial gallons).",
+  "rules": [
+    {
+      "id": "dewa.water_slabs",
+      "title": "Water slab tariff, residential (imperial gallons)",
+      "value": [
+        {"up_to": 6000, "aed_per_unit": 0.035},
+        {"up_to": 12000, "aed_per_unit": 0.04},
+        {"up_to": null, "aed_per_unit": 0.046}
+      ],
+      "unit": "AED per imperial gallon (3.5, 4.0 and 4.6 fils), band by band on the month's consumption in imperial gallons",
+      "measure": "imperial_gallon",
+      "applies_to": "residential water accounts of DEWA (commercial and industrial: the same prices with bands of 10,000 and 20,000 gallons)",
+      "effective_from": "2011-01-01",
+      "effective_from_basis": "every archived copy from October 2019 to January 2025 shows these slabs; the October 2019 copy dates the tariff decision to 1 January 2011",
+      "effective_to": "2025-03-01",
+      "sources": [{"id": "dewa_slab_tariff_archive", "where": "Water Tariff, Residential, copies of October 2019 to January 2025"}, {"id": "dewa_m3_news", "where": "whole notice"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Replaced by the same prices per cubic metre from the March 2025 billing cycle."
+    },
+    {
+      "id": "dewa.water_slabs",
+      "title": "Water slab tariff, residential (cubic metres)",
+      "value": [
+        {"up_to": 27, "aed_per_unit": 7.7},
+        {"up_to": 54, "aed_per_unit": 8.8},
+        {"up_to": null, "aed_per_unit": 10.12}
+      ],
+      "unit": "AED per cubic metre, band by band on the month's consumption in m³ (the first 27 m³ at 7.70, the next 27 at 8.80, the rest at 10.12)",
+      "measure": "m3",
+      "applies_to": "residential water accounts of DEWA (commercial and industrial: the same prices with bands at 45 and 91 m³)",
+      "effective_from": "2025-03-01",
+      "effective_from_basis": "DEWA moved water to the cubic metre 'starting from the March 2025 billing cycle' (news of 9 February 2025)",
+      "effective_to": null,
+      "sources": [{"id": "dewa_slab_tariff", "where": "Water Tariff, Residential"}, {"id": "dewa_m3_news", "where": "title and first paragraph"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "DEWA's calculator charges 30 m³ as 27 × 7.70 + 3 × 8.80 = AED 234.30 before fuel surcharge and VAT (checked by hand on 13 December 2026). 7.70 = 0.035 × 220, so the price per litre is unchanged; the band edges of 27 and 54 m³ are about 6,000 and 12,000 gallons."
+    },
+    {
+      "id": "dewa.water_fuel_surcharge",
+      "title": "Fuel surcharge on water",
+      "value": 0.006,
+      "unit": "AED per imperial gallon (0.6 fils)",
+      "measure": "imperial_gallon",
+      "applies_to": "every gallon, on top of the slab tariff",
+      "effective_from": "2019-10-01",
+      "effective_from_basis": "earliest archived copy (October 2019)",
+      "effective_to": "2021-01-01",
+      "sources": [{"id": "dewa_slab_tariff_archive", "where": "Fuel Surcharge block, copies of October 2019 to October 2020"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Changes at the same time as the electricity surcharge on every archived copy."
+    },
+    {
+      "id": "dewa.water_fuel_surcharge",
+      "title": "Fuel surcharge on water",
+      "value": 0.004,
+      "unit": "AED per imperial gallon (0.4 fils)",
+      "measure": "imperial_gallon",
+      "applies_to": "every gallon, on top of the slab tariff",
+      "effective_from": "2021-01-01",
+      "effective_from_basis": "first archived copy that shows it is labelled January 2021",
+      "effective_to": "2022-08-01",
+      "sources": [{"id": "dewa_slab_tariff_archive", "where": "Fuel Surcharge block, copies of January 2021 to July 2022"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dewa.water_fuel_surcharge",
+      "title": "Fuel surcharge on water",
+      "value": 0.005,
+      "unit": "AED per imperial gallon (0.5 fils)",
+      "measure": "imperial_gallon",
+      "applies_to": "every gallon, on top of the slab tariff",
+      "effective_from": "2022-08-01",
+      "effective_from_basis": "first archived copy that shows it is labelled August 2022",
+      "effective_to": "2025-03-01",
+      "sources": [{"id": "dewa_slab_tariff_archive", "where": "Fuel Surcharge block, copies of August 2022 to January 2025"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dewa.water_fuel_surcharge",
+      "title": "Fuel surcharge on water",
+      "value": 1.1,
+      "unit": "AED per cubic metre",
+      "measure": "m3",
+      "applies_to": "every cubic metre, on top of the slab tariff",
+      "effective_from": "2025-03-01",
+      "effective_from_basis": "the unit changed with the March 2025 billing cycle; the first archived copy in cubic metres (May 2025) shows AED 1.100/m³, which is 0.5 fils × 220",
+      "effective_to": null,
+      "sources": [{"id": "dewa_slab_tariff", "where": "Fuel Surcharge - December 2026, Water"}, {"id": "dewa_slab_tariff_archive", "where": "copies of May 2025 to December 2026"}],
+      "kind": "primary",
+      "checked": "2026-12-13"
+    },
+    {
+      "id": "dewa.water_meter_service_charge",
+      "title": "Meter service charge, water",
+      "value": {"type_1": 5, "type_2": 7},
+      "unit": "AED per meter for each monthly bill, by meter type (the page gives the figures by meter type, without a unit or period)",
+      "applies_to": "each water meter; the page does not say which meters are type 1 or 2",
+      "effective_from": "2025-05-23",
+      "effective_from_basis": "in force by this date: earliest archived copy that lists it (23 May 2025); the copy of 20 January 2025 does not",
+      "effective_to": null,
+      "sources": [{"id": "dewa_slab_tariff", "where": "Water Tariff, Meter Service Charge"}, {"id": "dewa_slab_tariff_archive", "where": "copy of 23 May 2025"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Left out of DEWA's calculator, and of dewa_bill() unless include_meter_charges=True."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "topic": "housing_fee",
+  "title": "Housing fee (Dubai Municipality, collected on the DEWA bill)",
+  "about": "A municipality fee of 5% of the yearly rent, added to the monthly electricity and water bill in twelve parts. Dubai Municipality also charges it on owned homes, on a rental value.",
+  "rules": [
+    {
+      "id": "dm.housing_fee",
+      "title": "Housing fee",
+      "value": 0.05,
+      "unit": "share of the yearly rent; DEWA adds one twelfth of it to each monthly bill",
+      "applies_to": "tenants in Dubai, on the yearly rent of the registered tenancy contract (u.ae). Dubai Municipality also bills owned units on a rental value and lets residents apply to amend the fee on leased or owned units (DM services page); how the rental value of an owned home is set is not on the pages we read.",
+      "effective_from": null,
+      "effective_from_basis": "in force when checked; neither page gives a start date",
+      "effective_to": null,
+      "sources": [{"id": "uae_leasing", "where": "Registering lease agreements (Dubai)"}, {"id": "dm_services", "where": "Adjust Housing Fees"}],
+      "kind": "primary",
+      "checked": "2026-12-13",
+      "note": "Example: rent AED 55,000 a year → 55,000 × 5% = 2,750 a year → AED 229.17 a month. UAE nationals are widely reported to be exempt, but neither official page we read says so, so housing_fee() does not assume it."
+    }
+  ]
+}

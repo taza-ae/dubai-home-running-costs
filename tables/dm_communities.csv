@@ -1,0 +1,225 @@
+community_no,name_en,name_ar,rta_paid_parking_area,rta_paid_parking_spaces
+101,NAKHLAT DEIRA,نخلة ديره,,
+111,AL CORNICHE,الكورنيش,AREA 111,566
+112,AL RAS,الراس,AREA 112,1441
+113,AL DAGHAYA,الضغاية,AREA 113,485
+114,AL BUTEEN,البطين,AREA 114,4137
+115,AL SABKHA,السبخة,AREA 115,2530
+116,AYAL NASIR,عيال ناصر,AREA 116,1840
+117,AL MURAR,المرر,AREA 117,2025
+118,NAIF,نايف,AREA 118,2056
+119,AL RIGGA,الرقة,AREA 119,2325
+121,CORNICHE DEIRA,كورنيش ديره,,
+122,AL BARAHA,البراحة,AREA 122,2914
+123,AL MUTEENA,المطينة,AREA 123,2566
+124,AL MURAQQABAT,المرقبات,AREA 124,3848
+125,RIGGAT AL BUTEEN,رقة البطين,AREA 125,2594
+126,ABU HAIL,أبو هيل,AREA 126,67
+127,HOR AL ANZ,هور العنز,AREA 127,4045
+128,AL KHABAISI,الخبيصي,AREA 128,793
+129,PORT SAEED,بور سعيد,AREA 129,4717
+131,AL HAMRIYA PORT,ميناء الحمرية,,
+132,AL WUHEIDA,الوحيدة,,
+133,HOR AL ANZ EAST,هور العنز شرق,AREA 133,3273
+134,AL MAMZAR,الممزر,AREA 134,301
+213,NADD SHAMMA,ند شما,,
+214,AL GARHOUD,القرهود,AREA 214,4435
+215,UMM RAMOOL,أم رمول,AREA 215,769
+216,AL RASHIDIYA,الراشدية,AREA 216,297
+221,DUBAI INT'L AIRPORT,مطار دبي الدولي,AREA 221,737
+226,AL TWAR FIRST,الطوار الأولى,AREA 226,1016
+227,AL TWAR SECOND,الطوار الثانية,AREA 227,172
+228,AL TWAR THIRD,الطوار الثالثة,,
+231,AL NAHDA FIRST,النهدة الأولى,AREA 231,947
+232,AL QUSAIS,القصيص,AREA 232,2243
+233,AL TWAR FIFTH,الطوار الخامسة,AREA 233,1069
+234,AL TWAR FOURTH,الطوار الرابعة,,
+241,AL NAHDA SECOND,النهدة الثانية,AREA 241,5366
+242,AL QUSAIS IND. FIRST,القصيص الصناعية الأولى,AREA 242,349
+243,AL QUSAIS IND. SECOND,القصيص الصناعية الثانية,AREA 243,196
+244,MUHAISANAH THIRD,محيصنة الثالثة,,
+245,MUHAISANAH FOURTH,محيصنة الرابعة,AREA 245,175
+246,AL QUSAIS IND. THIRD,القصيص الصناعية الثالثة,AREA 246,139
+247,AL QUSAIS IND. FOURTH,القصيص الصناعية الرابعة,AREA 247,145
+248,AL QUSAIS IND. FIFTH,القصيص الصناعية الخامسة,,
+251,MIRDIF,مردف,,
+252,MUSHRAIF,مشرف,,
+261,MUHAISNAH FIRST,محيصنة الأولى,,
+262,AL MIZHAR FIRST,المزهر الأولى,,
+263,AL MIZHAR SECOND,المزهر الثانية,,
+264,MUHAISANAH SECOND,محيصنة الثانية,,
+265,AL MIZHAR FOURTH,المزهر الرابعة,,
+266,AL MIZHAR THIRD,المزهر الثالثة,,
+267,MUHAISANAH FIFTH,محيصنة الخامسة,,
+268,OUD AL MUTEENA,عود المطينة,,
+271,WADI ALAMARDI,وادي العمردي,,
+281,AL KHWANEEJ FIRST,الخوانيج الأولى,,
+282,AL KHWANEEJ SECOND,الخوانيج الثانية,,
+283,ALEYAS,العياص,,
+284,AL TTAY,الطي,,
+302,JUMEIRA BAY,جميرا باي,,
+303,WORLD ISLANDS,جزر العالم,,
+304,JUMEIRA ISLAND 2,جزيرة جميرا الثانية,,
+311,AL SHINDAGHA,الشندغة,AREA 311,713
+312,AL SOUQ AL KABEER,السوق الكبير,AREA 312,2643
+313,AL HAMRIYA,الحمرية,AREA 313,1668
+314,UMM HURAIR FIRST,أم هرير الأولى,AREA 314,774
+315,UMM HURAIR SECOND,أم هرير الثانية,AREA 315,2497
+316,AL RAFFA,الرفاعة,AREA 316,3266
+317,MANKHOOL,منخول,AREA 317,2518
+318,AL KARAMA,الكرامة,AREA 318,10210
+319,OUD METHA,عود ميثاء,AREA 319,4164
+321,MADINAT DUBAI AL MELAHEYAH,مدينة دبي الملاحية,AREA 321,370
+322,AL HUDAIBA,الحضيبة,AREA 322,1515
+323,AL JAFILIYA,الجافلية,AREA 323,945
+324,AL KIFAF,الكفاف,AREA 324,325
+325,ZAA'BEEL FIRST,زعبيل الأولى,,
+326,AL JADAF,الجداف,,
+332,JUMEIRA FIRST,جميرا الأولى,AREA 332,694
+333,AL BADA',البدع,AREA 333,1410
+334,AL SATWA,السطوة,AREA 334,997
+335,TRADE CENTER FIRST,المركز التجاري الأولى,AREA 335,1418
+336,TRADE CENTER SECOND,المركز التجاري الثانية,AREA 336,945
+337,ZAA'BEEL SECOND,زعبيل الثانية,AREA 337,532
+342,JUMEIRA SECOND,جميرا الثانية,AREA 342,167
+343,AL WASL,الوصل,AREA 343,3019
+345,BURJ KHALIFA,برج خليفة,AREA 345,365
+346,BUSINESS BAY,الخليج التجاري,AREA 346,250
+347,AL MERKADH,المركاض,,
+352,JUMEIRA THIRD,جميرا الثالثة,AREA 352,402
+353,AL SAFA FIRST,الصفا الأولى,AREA 353,267
+354,AL QOUZ FIRST,القوز الأولى,AREA 354,486
+355,GHADEER AL TAIR,غدير الطير,,
+356,UMM SUQEIM FIRST,أم سقيم الأولى,AREA 356,260
+357,AL SAFA SECOND,الصفا الثانية,AREA 357,84
+358,AL QOUZ THIRD,القوز الثالثة,AREA 358,660
+359,AL QOUZ FOURTH,القوز الرابعة,AREA 359,190
+362,UMM SUQEIM SECOND,أم سقيم الثانية,AREA 362,192
+363,AL MANARA,المنارة,AREA 363,352
+364,AL QOUZ IND.FIRST,القوز الصناعية الأولى,AREA 364,1031
+365,AL QOUZ IND.SECOND,القوز الصناعية الثانية,AREA 365,1
+366,UMM SUQEIM THIRD,أم سقيم الثالثة,AREA 366,42
+367,UMM AL SHEIF,أم الشيف,AREA 367,20
+368,AL QOUZ IND.THIRD,القوز الصناعية الثالثة,AREA 368,787
+369,AL QOUZ IND.FOURTH,القوز الصناعية الرابعة,AREA 369,45
+372,AL SAFOUH FIRST,الصفوح الأولى,AREA 372,15
+373,AL BARSHA FIRST,البرشاء الأولى,AREA 373,3661
+375,AL BARSHA THIRD,البرشاء الثالثة,,
+376,AL BARSHA SECOND,البرشاء الثانية,AREA 376,1132
+381,NAKHLAT JUMEIRA,نخلة جميرا,,
+382,AL SAFOUH SECOND,الصفوح الثانية,AREA 382,9906
+383,AL THANYAH FIRST,الثنيه الأولى,,
+384,AL THANYAH SECOND,الثنيه الثانية,,
+388,AL THANYAH THIRD,الثنيه الثالثة,AREA 388,150
+392,MARSA DUBAI,مرسى دبي,AREA 392,782
+393,AL THANYAH FIFTH,الثنيه الخامسة,,
+394,AL THANYAH  FOURTH,الثنيه الرابعة,,
+412,AL KHEERAN,الخيران,AREA 412,69
+413,RAS AL KHOR,راس الخور,,
+415,AL KHEERAN FIRST,الخيران الأولى,,
+416,NADD AL HAMAR,ند الحمر,AREA 416,77
+421,AL WARQA'A FIRST,الورقاء الأولى,,
+422,AL WARQA'A SECOND,الورقاء الثانية,,
+423,AL WARQA'A THIRD,الورقاء الثالثة,,
+424,AL WARQA'A FOURTH,الورقاء الرابعة,,
+425,AL WARQA'A FIFTH,الورقاء الخامسة,,
+431,AL ATHBAH,العذبة,,
+501,NAKHLAT JABAL ALI,نخلة جبل علي,,
+502,AL WAJEHA AL BAHRIAH,الواجهة البحرية,,
+511,HESSYAN FIRST,حصيان الأولى,,
+512,HESSYAN SECOND,حصيان الثانية,,
+513,SAIH SHUAIB 1,سيح شعيب 1,,
+516,JABAL ALI INDUSTRIAL THIRD,جبل علي الصناعية الثالثة,,
+518,JABAL ALI INDUSTRIAL SECOND,جبل علي الصناعية الثانية,,
+521,MADINAT AL MATAAR,مدينة المطار,,
+531,SAIH SHUAIB 2,سيح شعيب 2,,
+532,SAIH SHUAIB 3,سيح شعيب 3,,
+533,SAIH SHUAIB 4,سيح شعيب 4,,
+591,JABAL ALI FIRST,جبل علي الأولى,,
+592,JABAL ALI SECOND,جبل علي الثانية,,
+593,JABAL ALI THIRD,جبل علي الثالثة,,
+594,MENA JABAL ALI,ميناء جبل علي,,
+597,DUBAI INVESTMENT PARK SECOND,مجمع دبي للاستثمار الثاني,,
+598,DUBAI INVESTMENT PARK FIRST,مجمع دبي للاستثمار الأول,,
+599,JABAL ALI INDUSTRIAL FIRST,جبل علي الصناعية الأولى,,
+611,BU KADRA,بو كدرة,,
+612,RAS AL KHOR IND. FIRST,رأس الخور الصناعية الأولى,AREA 612,65
+613,RAS AL KHOR IND. SECOND,رأس الخور الصناعية الثانية,AREA 613,719
+614,RAS AL KHOR IND. THIRD,رأس الخور الصناعية الثالثة,,
+615,NADD AL SHIBA SECOND,ند الشبا الثانية,,
+616,NADD AL SHIBA THIRD,ند الشبا الثالثة,,
+617,NADD AL SHIBA FOURTH,ند الشبا الرابعة,,
+618,NADD AL SHIBA FIRST,ند الشبا الأولى,,
+621,WARSAN FIRST,ورسان الأولى,,
+622,WARSAN SECOND,ورسان الثانية,,
+624,WARSAN FOURTH,ورسان الرابعة,,
+626,NADD HESSA,ند حصه,AREA 626,2340
+631,HADAEQ SHEIKH MOHAMMED BIN RASHID,حدائق الشيخ محمد بن راشد,,
+643,WADI AL SAFA 2,وادي الصفا 2,,
+645,WADI AL SAFA 3,وادي الصفا 3,,
+646,WADI AL SAFA 4,وادي الصفا 4,,
+648,WADI AL SAFA 5,وادي الصفا 5,,
+664,WADI AL SAFA 6,وادي الصفا 6,,
+665,WADI AL SAFA 7,وادي الصفا 7,,
+671,AL BARSHA SOUTH FIRST,البرشاء جنوب الأولى,,
+672,AL BARSHA SOUTH SECOND,البرشاء جنوب الثانية,,
+673,AL BARSHA SOUTH THIRD,البرشاء جنوب الثالثة,,
+674,AL HEBIAH FIRST,الحبيه الأولى,,
+675,AL HEBIAH SECOND,الحبيه الثانية,,
+676,AL HEBIAH THIRD,الحبيه الثالثة,,
+677,AL HEBIAH SIXTH,الحبيه السادسة,,
+681,AL BARSHA SOUTH FOURTH,البرشاء جنوب الرابعة,,
+682,AL HEBIAH FOURTH,الحبيه الرابعة,,
+683,AL HEBIAH FIFTH,الحبيه الخامسة,,
+684,AL BARSHA SOUTH FIFTH,البرشاء جنوب الخامسة,,
+685,ME'AISEM FIRST,معيصم الأولى,,
+686,ME'AISEM SECOND,معيصم الثانية,,
+711,AL AWIR FIRST,العوير الأولى,,
+721,AL AWIR SECOND,العوير الثانية,,
+724,ENKHALI,نخلي,,
+727,AL WOHOOSH,الوحوش,,
+731,LEHBAB FIRST,لهباب الأولى,,
+735,AL MERYAL,المريال,,
+736,NAZWAH,نزوه,,
+811,WARSAN THIRD,ورسان الثالثة,,
+812,AL ROWAIYAH FIRST,الرويه الأولى,,
+813,AL ROWAIYAH SECOND,الرويه الثانية,,
+814,AL ROWAIYAH THIRD,الرويه الثالثة,,
+821,MEREIYEEL,مرييل,,
+824,UMM AL DAMAN,أم الدمن,,
+826,LE HEMAIRA,الحميرا,,
+831,LEHBAB SECOND,لهباب الثانية,,
+835,UMM AL MO'MENEEN,أم المؤمنين,,
+841,MARGHAM,مرغم,,
+845,AL MAHA,المها,,
+847,UMM ESELAY,أم السلي,,
+851,REMAH,رماح,,
+857,MARGAB,مرقب,,
+861,YARAAH,يراح,,
+891,HATTA,حتا,,
+911,MADINAT HIND 1,مدينة هند 1,,
+912,MADINAT HIND 2,مدينة هند 2,,
+913,MADINAT HIND 3,مدينة هند 3,,
+914,MADINAT HIND 4,مدينة هند 4,,
+915,AL YUFRAH 1,اليفره 1,,
+917,AL MARMOOM,المرموم,,
+919,AL YUFRAH 2,اليفره 2,,
+921,AL YALAYIS 1,اليلايس 1,,
+922,AL YALAYIS 2,اليلايس 2,,
+923,AL YALAYIS 3,اليلايس 3,,
+924,AL YALAYIS 4,اليلايس 4,,
+925,AL YALAYIS 5,اليلايس 5,,
+931,AL LESAILY,الليسيلي,,
+941,GRAYTEESAH,قريطيسه,,
+945,AL FAGAA,الفقع,,
+951,SAIH AL SALAM,سيح السلم,,
+956,AL HATHMAH,الحثمة,,
+961,MADINAT LATIFA,مدينة لطيفة,,
+967,GHADEER BARASHY,غدير براشي,,
+971,SAIH AL DAHAL,سيح الدحل,,
+975,AL O'SHOOSH,العشوش,,
+978,SAIH SHUA'ALAH,سيح شعيله,,
+981,MUGATRAH,مقطره,,
+987,AL LAYAN 1,الليان 1,,
+988,AL LAYAN 2,الليان 2,,
+991,HEFAIR,حفير,,

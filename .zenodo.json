@@ -1,0 +1,21 @@
+{
+  "title": "Dubai home running costs: DEWA tariffs, fuel surcharge, sewerage and housing fees, Salik and parking as data with their official sources",
+  "upload_type": "software",
+  "description": "<p>DEWA electricity and water slab tariffs with the monthly fuel surcharge since October 2019, meter service charges, the Dubai Municipality sewerage fee and housing fee, Salik variable tolls, Parkin public parking tariffs with a decoder for zone codes, and the district cooling bill structure of Executive Council Resolution 6/2021, as versioned records that cite the official page and the date each figure applies from, with Python and JavaScript libraries that share one test suite.</p><p>Credit: Source: Taza (https://taza.ae), dubai-home-running-costs. Records, tables and documentation CC BY 4.0; code MIT. Not financial advice. None of the authorities named has reviewed or endorsed this work.</p>",
+  "creators": [
+    {
+      "name": "Taza"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": ["Dubai", "UAE", "DEWA", "electricity tariff", "water tariff", "fuel surcharge", "sewerage fee", "housing fee", "Salik", "parking", "district cooling", "open data"],
+  "related_identifiers": [
+    {
+      "identifier": "https://taza.ae/",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "dubai-home-running-costs",
+  "version": "1.0.0",
+  "description": "What a Dubai home costs to run, as data with official sources: DEWA electricity and water tariffs and fuel surcharge, sewerage and housing fees, Salik tolls, parking tariffs and zone codes.",
+  "type": "module",
+  "main": "js/index.js",
+  "exports": { ".": "./js/index.js", "./data.json": "./python/dubai_home_running_costs/data.json" },
+  "files": ["js/index.js", "js/data.js", "python/dubai_home_running_costs/data.json"],
+  "scripts": { "test": "node --test js/" },
+  "keywords": ["dubai", "uae", "dewa", "electricity", "water", "tariff", "fuel-surcharge", "sewerage", "housing-fee", "salik", "parking", "district-cooling"],
+  "homepage": "https://taza.ae/",
+  "repository": { "type": "git", "url": "git+https://github.com/taza-ae/dubai-home-running-costs.git" },
+  "author": "Taza <info@taza.ae> (https://taza.ae/)",
+  "license": "MIT AND CC-BY-4.0"
+}

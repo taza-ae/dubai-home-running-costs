@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dubai-home-running-costs"
+version = "1.0.0"
+description = "What a Dubai home costs to run, as data with official sources: DEWA tariffs and fuel surcharge, sewerage and housing fees, Salik tolls, parking tariffs and zone codes."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT (code); CC BY 4.0 (data)" }
+authors = [{ name = "Taza", email = "info@taza.ae" }]
+keywords = ["dubai", "uae", "dewa", "electricity", "water", "tariff", "fuel surcharge", "sewerage", "housing fee", "salik", "parking"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.urls]
+Homepage = "https://taza.ae/"
+Source = "https://github.com/taza-ae/dubai-home-running-costs"
+
+[tool.setuptools]
+packages = ["dubai_home_running_costs"]
+
+[tool.setuptools.package-data]
+dubai_home_running_costs = ["data.json"]
