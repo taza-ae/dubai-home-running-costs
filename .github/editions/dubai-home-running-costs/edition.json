@@ -1,0 +1,88 @@
+{
+  "name": "dubai-home-running-costs",
+  "github": "taza-ae/dubai-home-running-costs",
+  "doi": "",
+  "title": "Dubai Home Running Costs with Official Sources",
+  "subtitle": "DEWA tariffs, fuel surcharge, sewerage and housing fees, Salik and parking",
+  "pretty_name": "Dubai home running costs",
+  "licence": {
+    "hf": {
+      "license": "other",
+      "license_name": "cc-by-4.0-and-dubai-open-data-licence",
+      "license_link": "LICENSE.md"
+    },
+    "kaggle": "other",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "records.csv",
+    "rules/*.json",
+    "tables/*.csv",
+    "SOURCES.md",
+    "LICENSE.md",
+    "NOTICE",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "kaggle_exclude": [],
+  "hf_images": [],
+  "cover": [
+    ".github/social-preview.png",
+    ".github/social-preview.jpg",
+    "img/cover.webp"
+  ],
+  "hf_tags": [
+    "dubai",
+    "uae",
+    "dewa",
+    "electricity",
+    "water",
+    "utility-tariffs",
+    "fuel-surcharge",
+    "salik",
+    "parking",
+    "cost-of-living",
+    "housing",
+    "open-data",
+    "tabular"
+  ],
+  "hf_size": "1K<n<10K",
+  "hf_configs": [
+    {
+      "config_name": "records",
+      "data_files": "records.csv",
+      "default": true
+    },
+    {
+      "config_name": "dewa_fuel_surcharge",
+      "data_files": "tables/dewa_fuel_surcharge.csv"
+    },
+    {
+      "config_name": "parking_tariffs",
+      "data_files": "tables/parking_tariffs.csv"
+    },
+    {
+      "config_name": "dm_communities",
+      "data_files": "tables/dm_communities.csv"
+    },
+    {
+      "config_name": "salik_gates",
+      "data_files": "tables/salik_gates.csv"
+    },
+    {
+      "config_name": "rta_parking_rates",
+      "data_files": "tables/rta_parking_rates.csv"
+    }
+  ],
+  "kaggle_keywords": [
+    "real estate",
+    "housing",
+    "finance",
+    "energy",
+    "tabular",
+    "asia"
+  ],
+  "notebook_title": "Dubai home running costs: starter notebook",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-home-running-costs"
+}
