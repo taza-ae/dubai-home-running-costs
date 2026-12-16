@@ -84,5 +84,8 @@
     "asia"
   ],
   "notebook_title": "Dubai home running costs: starter notebook",
-  "credit_line": "Source: Taza (https://taza.ae), dubai-home-running-costs"
+  "credit_line": "Source: Taza (https://taza.ae), dubai-home-running-costs",
+  "update_frequency": "monthly",
+  "sources": "Official pages of DEWA, Dubai Municipality, Salik, Parkin and the Regulatory and Supervisory Bureau, and open data of the RTA and Dubai Municipality. Each record links its source; SOURCES.md lists them with archived copies.",
+  "notebook_tags": ["housing", "finance", "energy", "data visualization", "pandas"]
 }

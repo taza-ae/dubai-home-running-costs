@@ -1,0 +1,110 @@
+{
+ "records.csv": {
+  "description": "Every tariff and fee, one row per version",
+  "columns": {
+   "topic": "Topic of the record",
+   "id": "Stable id of the rule; a rule that changed has several rows, one per version",
+   "title": "What the figure is, in plain words",
+   "value": "The value as JSON text: a number, an object or a list of bands. Read unit with it",
+   "unit": "Unit of the value",
+   "effective_from": "First day the value applies; empty where the official page gives no date",
+   "effective_to": "Day the value stopped applying; empty while it is in force",
+   "sources": "Official source with the article or section",
+   "source_urls": "Links to the official sources",
+   "archived_urls": "Archived copies of the sources",
+   "checked": "Day we last read the source"
+  }
+ },
+ "district_cooling.json": {
+  "description": "Full records: district cooling"
+ },
+ "electricity.json": {
+  "description": "Full records: electricity"
+ },
+ "housing_fee.json": {
+  "description": "Full records: housing fee"
+ },
+ "parking.json": {
+  "description": "Full records: parking"
+ },
+ "salik.json": {
+  "description": "Full records: salik"
+ },
+ "sewerage.json": {
+  "description": "Full records: sewerage"
+ },
+ "sources.json": {
+  "description": "Full records: sources"
+ },
+ "water.json": {
+  "description": "Full records: water"
+ },
+ "dewa_fuel_surcharge.csv": {
+  "description": "DEWA fuel surcharge month by month since October 2019",
+  "columns": {
+   "month": "Month, YYYY-MM",
+   "electricity_aed_per_kwh": "Fuel surcharge on electricity, AED per kWh",
+   "water_aed_per_imperial_gallon": "Fuel surcharge on water, AED per imperial gallon (until February 2025)",
+   "water_aed_per_m3": "Fuel surcharge on water, AED per cubic metre (from March 2025)",
+   "source_archived_copy": "Archived copy of DEWA's tariff page the figure was read from",
+   "copy_date": "Date of that copy, YYYYMMDD"
+  }
+ },
+ "dm_communities.csv": {
+  "description": "Community numbers behind parking codes",
+  "columns": {
+   "community_no": "Dubai Municipality community number: the digits of a parking code such as 365C",
+   "name_en": "English name of the community",
+   "name_ar": "Arabic name of the community",
+   "rta_paid_parking_area": "RTA paid-parking area, where there is one",
+   "rta_paid_parking_spaces": "Paid parking spaces in that area"
+  }
+ },
+ "parking_tariffs.csv": {
+  "description": "Parkin fares by zone letter and duration",
+  "columns": {
+   "zone_letters": "Letters of the parking zone, as on the sign after the community number",
+   "description": "Parkin's name for the zone type",
+   "charging_hours": "Hours when parking is charged",
+   "days": "Days when parking is charged",
+   "duration_hours": "Length of stay in hours",
+   "non_peak_aed": "Fare outside peak hours, AED",
+   "peak_aed": "Fare in peak hours, AED"
+  }
+ },
+ "rta_parking_rates.csv": {
+  "description": "Parking fares as the RTA published them",
+  "columns": {
+   "month": "Month, YYYY-MM",
+   "zone_as_published": "Zone label as the RTA published it",
+   "duration_hours": "Length of stay in hours",
+   "fare_aed": "Fare, AED"
+  }
+ },
+ "salik_gates.csv": {
+  "description": "Salik toll gates and their positions",
+  "columns": {
+   "gate": "Name of the toll gate",
+   "lat": "Latitude, WGS 84",
+   "lon": "Longitude, WGS 84"
+  }
+ },
+ "SOURCES.md": {
+  "description": "Sources with links and archived copies"
+ },
+ "LICENSE.md": {
+  "description": "Licence of the tables and of the source records"
+ },
+ "NOTICE": {
+  "description": "Credit line"
+ },
+ "CHANGELOG.md": {
+  "description": "What changed in each edition"
+ },
+ "CITATION.cff": {
+  "description": "Citation for papers"
+ },
+ "llms.txt": {
+  "description": "Short summary for language models"
+ }
+}

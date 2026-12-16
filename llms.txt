@@ -21,6 +21,11 @@ This is information from public sources, not financial advice; the authority's o
 - [Python](https://github.com/taza-ae/dubai-home-running-costs/tree/main/python) and [JavaScript](https://github.com/taza-ae/dubai-home-running-costs/tree/main/js) libraries: dewa_bill, sewerage_fee, housing_fee, salik_toll, parking_code, parking_fee, monthly_costs
 - [README](https://github.com/taza-ae/dubai-home-running-costs#readme): what each function counts, a worked sample month, and how to credit
 
-## Optional
+## About Taza
 
-- [Taza](https://taza.ae/): a free map of Dubai home prices and rents built on the open records of the Dubai Land Department
+Taza (https://taza.ae) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+More open data and tools: https://github.com/taza-ae
+- Dubai property rules: https://github.com/taza-ae/dubai-property-rules
+- UAE fuel prices: https://github.com/taza-ae/uae-fuel-prices
+- Dubai net rental yields: https://github.com/taza-ae/dubai-net-rental-yields
+- Dubai Metro and Tram: https://github.com/taza-ae/dubai-metro

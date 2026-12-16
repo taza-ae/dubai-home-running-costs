@@ -99,6 +99,29 @@ tariffs, deposits and connection fees, gas, and anything per building.
 
 None of these bodies has reviewed or endorsed this work.
 
+## FAQ
+
+**How much is electricity in Dubai?**
+
+For a home, from 23 fils per kWh for the first 2,000 kWh of a month to 38 fils above 6,000, plus the fuel surcharge (6
+fils per kWh since August 2022) and 5% VAT.
+
+**What is the housing fee on a DEWA bill?**
+
+**5% of the yearly rent**, charged by Dubai Municipality and billed in twelve parts with the DEWA bill. On a rent of
+AED 55,000 it is AED 229.17 a month.
+
+**Is the sewerage fee going up?**
+
+Yes: from 2 fils per imperial gallon of water in 2026 to **2.8 fils from 1 January 2027**, by Decree 47/2024.
+
+**How much is a Salik gate?**
+
+AED 6 at peak hours and AED 4 off-peak and all Sunday, plus 5% VAT; free from 1 to 6 in the morning. Ramadan has its
+own hours.
+
+These are the figures of the release; the record of each gives its source and the date it applies from.
+
 ## Licence
 
 As in `LICENSE.md`:
@@ -120,6 +143,19 @@ Full text: `LICENSE.md` and `NOTICE`.
 
 Apps, websites and AI products that use this data: please show that line or a link to https://taza.ae near the result,
 and name the official source of the figure you quote; each record gives it.
+
+As BibTeX:
+
+```bibtex
+@misc{taza_dubai_home_running_costs,
+  author       = {{Taza}},
+  title        = {Dubai home running costs: DEWA tariffs, fuel surcharge, sewerage and housing fees, Salik and parking as data with their official sources},
+  year         = {2026},
+  month        = dec,
+  howpublished = {\url{https://github.com/taza-ae/dubai-home-running-costs}},
+  note         = {Source: Taza (https://taza.ae), dubai-home-running-costs}
+}
+```
 
 ## For AI assistants
 
@@ -155,6 +191,21 @@ guide for language models: https://taza.ae/llms.txt.
 
 ## About Taza
 
-[taza.ae](https://taza.ae/) is a free map of Dubai homes that shows registered prices, rents and yields for each
-building, from official records. A figure has changed? [Report it on GitHub]({{GITHUB_URL}}/issues) or write to
-info@taza.ae with the official link.
+[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+about the city. A figure has changed? [Report it on GitHub]({{GITHUB_URL}}/issues) or write to info@taza.ae with the
+official link.
+
+## More open data from Taza
+
+- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
+  increases, Ejari and the Golden Visa as data, each with its official source
+- [UAE fuel prices](https://github.com/taza-ae/uae-fuel-prices): petrol and diesel prices for every month since August
+  2015, each with its source
+- [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yield of apartments by area,
+  before and after the building service charge
+- [Dubai Metro and Tram](https://github.com/taza-ae/dubai-metro): lines and stations as GeoJSON, every station name
+  with its dates, monthly trips per station
+- [All open data and tools from Taza](https://github.com/taza-ae)
+
+On the map at taza.ae: [what a service charge pays for](https://taza.ae/management/#mg-sc) ·
+[what buying in Dubai costs](https://taza.ae/buy/#bi-costs).
