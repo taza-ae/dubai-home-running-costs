@@ -9,6 +9,7 @@ The month-by-month fuel surcharge is in [tables/dewa_fuel_surcharge.csv](tables/
 
 - README: short FAQ, BibTeX, links to the editions on other platforms and to the rest of Taza's open data. No data
   changed.
+- The sample-month chart has a version for dark mode.
 
 ### v1.0.0 (14 December 2026)
 

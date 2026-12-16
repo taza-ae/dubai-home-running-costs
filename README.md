@@ -59,7 +59,7 @@ provider charges; their own pages prevail. Check the source of a figure before y
 a yearly rent of AED 80,000, a public sewer, and 20 Salik crossings at peak. Rates in force on 13 December 2026,
 meter charges included.
 
-<p align="center"><img src="img/sample-1br.svg" alt="Sample month for a one-bedroom flat: July AED 938.00, January AED 755.30. The housing fee and Salik are the same in both months; electricity is what changes." width="720"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="img/sample-1br-dark.svg"><img src="img/sample-1br.svg" alt="Sample month for a one-bedroom flat: July AED 938.00, January AED 755.30. The housing fee and Salik are the same in both months; electricity is what changes." width="720"></picture></p>
 
 | | July | January |
 |---|---:|---:|
