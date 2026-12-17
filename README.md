@@ -4,6 +4,8 @@
 
 # Dubai home running costs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319040.svg)](https://doi.org/10.5281/zenodo.25319040)
+
 What a home in Dubai costs to live in each month, as versioned data with the official page behind every figure:
 DEWA electricity and water tariffs with the monthly fuel surcharge since 2019, the Dubai Municipality sewerage and
 housing fees, Salik tolls, public parking tariffs with a decoder for zone codes such as `365C`, and what the
@@ -11,7 +13,7 @@ regulator says a district cooling bill may contain. Two small libraries, Python 
 
 **[All records as CSV](records.csv)** · [rules/](rules/) · [tables/](tables/) · [Sources](SOURCES.md) · [Changes](CHANGELOG.md) · [Python](#python) · [JavaScript](#javascript) · [For AI assistants](#for-ai-assistants) · [How to credit](#how-to-credit) · **[Open the map of Dubai homes](https://taza.ae/)**
 
-**Also on:** [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-home-running-costs) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-home-running-costs) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-home-running-costs-starter-notebook)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25319040) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-home-running-costs) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-home-running-costs) · [starter notebook](https://www.kaggle.com/code/tazaae/dubai-home-running-costs-starter-notebook)
 
 Bill estimators for Dubai are easy to find; the rates in them are typed in by hand and rarely say where they come from
 or since when. Here each figure is a record with its value, the date it applies from, the official source with the
@@ -268,6 +270,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-home-running-costs}},
+  doi          = {10.5281/zenodo.25319040},
   note         = {Source: Taza (https://taza.ae), dubai-home-running-costs}
 }
 ```
