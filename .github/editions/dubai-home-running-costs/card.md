@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-home-running-costs"><img src="img/cover.png" alt="Dubai home running costs: DEWA electricity and water, sewerage and housing fees, Salik and parking, as data with their official sources. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai home running costs
@@ -13,6 +15,7 @@ date the source was last read.
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** ·
 [GitHub]({{GITHUB_URL}}) (Python and JavaScript libraries, shared test suite) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-home-running-costs)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-home-running-costs)<!--/kaggle-->
 
 *Information from public sources, not financial advice. Your bill is what DEWA, Salik, Parkin or your cooling provider
@@ -153,6 +156,7 @@ As BibTeX:
   year         = {2026},
   month        = dec,
   howpublished = {\url{https://github.com/taza-ae/dubai-home-running-costs}},
+  doi          = {{{DOI}}},
   note         = {Source: Taza (https://taza.ae), dubai-home-running-costs}
 }
 ```
