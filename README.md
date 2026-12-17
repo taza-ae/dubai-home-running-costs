@@ -284,15 +284,15 @@ this work.
 
 ## More open data from Taza
 
-- [Dubai property rules](https://github.com/taza-ae/dubai-property-rules): purchase fees, mortgage caps, rent
-  increases, Ejari and the Golden Visa as data, each with its official source
-- [UAE fuel prices](https://github.com/taza-ae/uae-fuel-prices): petrol and diesel prices for every month since August
-  2015, each with its source
-- [Dubai net rental yields](https://github.com/taza-ae/dubai-net-rental-yields): rental yield of apartments by area,
-  before and after the building service charge
-- [Dubai Metro and Tram](https://github.com/taza-ae/dubai-metro): lines and stations as GeoJSON, every station name
-  with its dates, monthly trips per station
-- [All open data and tools from Taza](https://github.com/taza-ae)
+- [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
+  comes back and when, with a calculator
+- [UAE fuel prices](https://github.com/taza-ae/uae-fuel-prices): petrol and diesel prices for every month since
+  August 2015, each with its source
+- [Dubai climate at home](https://github.com/taza-ae/dubai-climate): balcony evenings, hot nights and humidity by
+  month since 1940
+- [Dubai service charges vs rents](https://github.com/taza-ae/dubai-service-charges-vs-rents): how the two moved in
+  the same apartment buildings, city lines from every base year
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [what a service charge pays for](https://taza.ae/management/#mg-sc) ·
 [what buying in Dubai costs](https://taza.ae/buy/#bi-costs).
