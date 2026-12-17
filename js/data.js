@@ -1,7 +1,7 @@
 // Built by tools/build.py from rules/*.json and tables/*.csv. Do not edit by hand.
 export default {
  "name": "dubai-home-running-costs",
- "version": "1.0.0",
+ "version": "1.0.1",
  "credit": "Source: Taza (https://taza.ae), dubai-home-running-costs, CC BY 4.0",
  "rules": [
   {

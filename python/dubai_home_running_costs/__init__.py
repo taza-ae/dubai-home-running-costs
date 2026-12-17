@@ -18,7 +18,7 @@ from decimal import ROUND_HALF_UP as _HALF_UP, Decimal as _D
 
 __all__ = ["data", "rule", "source", "dewa_bill", "sewerage_fee", "housing_fee", "salik_toll",
            "parking_code", "parking_fee", "monthly_costs", "fuel_surcharge_history", "GALLONS_PER_M3"]
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 with open(_os.path.join(_os.path.dirname(__file__), "data.json"), encoding="utf-8") as _f:
     data = _json.load(_f)

@@ -15,7 +15,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NAME = "dubai-home-running-costs"
-VERSION = "1.0.0"
+VERSION = "1.0.1"
 CREDIT = "Source: Taza (https://taza.ae), dubai-home-running-costs, CC BY 4.0"
 TOPICS = ["electricity", "water", "sewerage", "housing_fee", "salik", "parking", "district_cooling"]
 TABLES = ["dewa_fuel_surcharge", "parking_tariffs", "salik_gates", "dm_communities"]

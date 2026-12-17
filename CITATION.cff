@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Source: Taza (https://taza.ae), dubai-home-running-costs. If you use this data, please cite it as below and link to https://taza.ae."
-type: software
+type: dataset
 title: "Dubai home running costs: DEWA tariffs, fuel surcharge, sewerage and housing fees, Salik and parking as data with their official sources"
 abstract: >-
   DEWA electricity and water slab tariffs with the monthly fuel surcharge since October 2019, meter service charges,
@@ -12,8 +12,8 @@ authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.0"
-date-released: "2026-12-14"
+version: "1.0.1"
+date-released: "2026-12-17"
 url: "https://taza.ae/"
 repository-code: "https://github.com/taza-ae/dubai-home-running-costs"
 license:
