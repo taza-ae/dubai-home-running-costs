@@ -7,7 +7,7 @@
 # Dubai home running costs
 
 What **a home in Dubai costs to live in each month**, as versioned records with the official page behind every figure:
-DEWA electricity and water slab tariffs, the fuel surcharge month by month, meter service charges and VAT, the Dubai
+DEWA electricity and water slab tariffs, the fuel surcharge of each month on record, meter service charges and VAT, the Dubai
 Municipality sewerage fee and housing fee, Salik tolls, Parkin public parking fares with a decoder for zone codes such
 as `365C`, and what the regulator says a district cooling bill may contain. Each record has its value, unit, the date
 it applies from and until, the official source with the article or section, an archived copy of that source, and the
@@ -39,7 +39,7 @@ gives no start date: the figure was in force when the page was read.
 | `records.csv` | {{ROWS:records.csv}} | All records in one flat table: value, unit, dates, sources and their links, archived copies |
 | `rules/electricity.json`, `rules/water.json`, `rules/sewerage.json`, `rules/housing_fee.json`, `rules/salik.json`, `rules/parking.json`, `rules/district_cooling.json` | | The full records by topic: what each applies to, the basis of its start date, notes where an official page is unclear |
 | `rules/sources.json`, `SOURCES.md` | | The official sources: title, publisher, link, archived copy, date read |
-| `tables/dewa_fuel_surcharge.csv` | {{ROWS:tables/dewa_fuel_surcharge.csv}} | DEWA's fuel surcharge on electricity and water month by month since {{FIRST:tables/dewa_fuel_surcharge.csv:month}}, each row linked to the archived copy of DEWA's page it was read from |
+| `tables/dewa_fuel_surcharge.csv` | {{ROWS:tables/dewa_fuel_surcharge.csv}} | DEWA's fuel surcharge on electricity and water for each month since {{FIRST:tables/dewa_fuel_surcharge.csv:month}} that has an archived copy of DEWA's page, each row linked to the copy it was read from |
 | `tables/parking_tariffs.csv` | {{ROWS:tables/parking_tariffs.csv}} | Every Parkin zone letter: hours, days, duration, peak and non-peak fare, as on Parkin's page |
 | `tables/dm_communities.csv` | {{ROWS:tables/dm_communities.csv}} | Dubai Municipality community numbers (the digits of a parking code) with English and Arabic names, and the RTA paid-parking area of each community that has one |
 | `tables/salik_gates.csv` | {{ROWS:tables/salik_gates.csv}} | The Salik toll gates and their positions |

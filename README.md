@@ -32,7 +32,7 @@ provider charges; their own pages prevail. Check the source of a figure before y
 |---|---|---|---|
 | DEWA electricity, homes | 23, 28, 32, 38 fils per kWh for 0–2,000, 2,001–4,000, 4,001–6,000, over 6,000 kWh a month | 2011 | [DEWA slab tariff](https://www.dewa.gov.ae/en/consumer/billing/slab-tariff) |
 | DEWA water, homes | AED 7.70, 8.80, 10.12 per m³ for 0–27, 27–54, over 54 m³ a month | March 2025 billing (per imperial gallon before) | DEWA slab tariff; [DEWA news, 9 Feb 2025](https://www.dewa.gov.ae/en/about-us/media-publications/latest-news/2025/02/dewa-adopts-cubic-metre-as-the-unit) |
-| Fuel surcharge | 6 fils per kWh, AED 1.10 per m³ of water | August 2022 (month by month since October 2019 in [`tables/dewa_fuel_surcharge.csv`](tables/dewa_fuel_surcharge.csv)) | DEWA slab tariff and its archived copies |
+| Fuel surcharge | 6 fils per kWh, AED 1.10 per m³ of water | August 2022 (the months on record since October 2019 are in [`tables/dewa_fuel_surcharge.csv`](tables/dewa_fuel_surcharge.csv)) | DEWA slab tariff and its archived copies |
 | Meter service charge | AED 5 a month for a home's electricity meter, AED 5 for its water meter (larger meters 6, 7, 35) | by May 2025 | DEWA slab tariff |
 | VAT on DEWA | 5% | | DEWA slab tariff |
 | Sewerage fee | 2 fils per imperial gallon of water in 2026, 2.8 fils from 1 January 2027 (1.5 in 2025, 1 before) | 2015, 2025 | [Decree 1/2015](https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Decree%20No.%20%281%29%20of%202015.pdf), [Decree 47/2024](https://www.dm.gov.ae/documents/decree-no-47-of-2024-on-amendment-of-decree-no-1-of-2025-on-sewage-fee/) |
@@ -45,8 +45,9 @@ provider charges; their own pages prevail. Check the source of a figure before y
 31 records in [`rules/`](rules/), all in one flat table in [`records.csv`](records.csv), and five tables in
 [`tables/`](tables/):
 
-- [`dewa_fuel_surcharge.csv`](tables/dewa_fuel_surcharge.csv): the fuel surcharge on electricity and water month by
-  month since October 2019, each row linked to the archived copy of DEWA's page it was read from;
+- [`dewa_fuel_surcharge.csv`](tables/dewa_fuel_surcharge.csv): the fuel surcharge on electricity and water for each
+  month that has an archived copy of DEWA's page, 42 months between October 2019 and December 2026, each row linked to
+  the copy it was read from;
 - [`parking_tariffs.csv`](tables/parking_tariffs.csv): every Parkin zone letter, its hours and fares, as on Parkin's page;
 - [`dm_communities.csv`](tables/dm_communities.csv): the 224 Dubai Municipality community numbers with English and
   Arabic names, and the RTA paid-parking area of each of the 83 that have one (names and numbers only, no boundaries);
@@ -140,7 +141,7 @@ hrc.housing_fee(55_000)["monthly"]                # 229.17
 hrc.salik_toll("2026-12-14T08:30")                # {'band': 'peak', 'toll': 6, 'vat': 0.3, 'total': 6.3, ...}
 hrc.parking_code("365N")["name_en"]               # 'AL QOUZ IND.SECOND'
 hrc.parking_fee("365C", 2, peak=True)             # 8.4
-hrc.fuel_surcharge_history()[-1]                  # this month's fuel surcharge and the copy it was read from
+hrc.fuel_surcharge_history()[-1]                  # the latest month on record and the copy it was read from
 hrc.rule("dm.sewerage_fee")["sources"]            # where the figure comes from
 ```
 

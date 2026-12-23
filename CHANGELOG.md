@@ -1,7 +1,7 @@
 # Changes
 
 Each release of the data, and below it each change of a figure on an official page or in the law, with its source.
-The month-by-month fuel surcharge is in [tables/dewa_fuel_surcharge.csv](tables/dewa_fuel_surcharge.csv).
+The fuel surcharge of each month on record is in [tables/dewa_fuel_surcharge.csv](tables/dewa_fuel_surcharge.csv).
 
 ## Releases
 
@@ -15,10 +15,11 @@ The month-by-month fuel surcharge is in [tables/dewa_fuel_surcharge.csv](tables/
 ### v1.0.0 (14 December 2026)
 
 First release. 31 records from 17 official sources, read on 13 December 2026: DEWA electricity and water slab tariffs
-(water per imperial gallon until February 2025, per m³ since), the fuel surcharge in three versions and month by month
-since October 2019, meter service charges and VAT; the Dubai Municipality sewerage fee in four versions (Decree 1/2015,
-Decree 47/2024) and housing fee; Salik variable tolls with Ramadan timings, VAT and paired gates; Parkin's charging
-hours, premium peak hour and zone fares; the parking zone code; the district cooling bill structure of ECR 6/2021.
+(water per imperial gallon until February 2025, per m³ since), the fuel surcharge in three versions and for 42 months
+between October 2019 and December 2026, meter service charges and VAT; the Dubai Municipality sewerage fee in four
+versions (Decree 1/2015, Decree 47/2024) and housing fee; Salik variable tolls with Ramadan timings, VAT and paired
+gates; Parkin's charging hours, premium peak hour and zone fares; the parking zone code; the district cooling bill
+structure of ECR 6/2021.
 Tables of fuel surcharge, parking fares, Dubai Municipality communities, Salik gates and RTA parking fares. Python and
 JavaScript libraries with 37 shared test cases, five of them checked against DEWA's own calculator.
 

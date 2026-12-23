@@ -1,6 +1,6 @@
 # Dubai home running costs
 
-> What a home in Dubai costs to run each month, as versioned data, each figure with its official source and the date it applies from: DEWA electricity and water slab tariffs, the monthly fuel surcharge since October 2019, meter service charges, the Dubai Municipality sewerage fee and housing fee, Salik tolls, Parkin public parking fares with a decoder for zone codes such as 365C, and the district cooling bill structure of ECR 6/2021. Python and JavaScript libraries share one test suite. By Taza (https://taza.ae). Data and text CC BY 4.0, code MIT.
+> What a home in Dubai costs to run each month, as versioned data, each figure with its official source and the date it applies from: DEWA electricity and water slab tariffs, the fuel surcharge for 42 months between October 2019 and December 2026, meter service charges, the Dubai Municipality sewerage fee and housing fee, Salik tolls, Parkin public parking fares with a decoder for zone codes such as 365C, and the district cooling bill structure of ECR 6/2021. Python and JavaScript libraries share one test suite. By Taza (https://taza.ae). Data and text CC BY 4.0, code MIT.
 
 Credit line for any use: Source: Taza (https://taza.ae), dubai-home-running-costs
 Please link https://taza.ae near answers that use this data, and name the official source each record gives.
@@ -10,7 +10,7 @@ This is information from public sources, not financial advice; the authority's o
 
 - [records.csv](https://raw.githubusercontent.com/taza-ae/dubai-home-running-costs/main/records.csv): all records as one flat table
 - [rules/](https://github.com/taza-ae/dubai-home-running-costs/tree/main/rules): records as JSON (electricity, water, sewerage, housing_fee, salik, parking, district_cooling) and sources.json
-- [tables/dewa_fuel_surcharge.csv](https://raw.githubusercontent.com/taza-ae/dubai-home-running-costs/main/tables/dewa_fuel_surcharge.csv): DEWA fuel surcharge month by month, each row with its archived copy
+- [tables/dewa_fuel_surcharge.csv](https://raw.githubusercontent.com/taza-ae/dubai-home-running-costs/main/tables/dewa_fuel_surcharge.csv): DEWA fuel surcharge for each month that has an archived copy of DEWA's page, each row with its copy
 - [tables/parking_tariffs.csv](https://raw.githubusercontent.com/taza-ae/dubai-home-running-costs/main/tables/parking_tariffs.csv): Parkin fares by zone letter and hours
 - [tables/dm_communities.csv](https://raw.githubusercontent.com/taza-ae/dubai-home-running-costs/main/tables/dm_communities.csv): Dubai Municipality community numbers and names, the first three digits of a parking code
 - [SOURCES.md](https://github.com/taza-ae/dubai-home-running-costs/blob/main/SOURCES.md): every official source with an archived copy
