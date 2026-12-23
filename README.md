@@ -116,7 +116,7 @@ and for water separately; `dewa_bill` does the same unless you pass `include_met
 
 - **One figure, several versions.** When a rate changes, the old record gets an `effective_to` date and a new record
   starts. Ask for a date and you get the rate of that date: the sewerage fee has four versions, the fuel surcharge
-  three, water two (per gallon, then per m³).
+  three for electricity and four for water, the water tariff two (per gallon, then per m³).
 - **Primary sources only.** A law or the page of the authority that charges the fee. Each source in
   [`rules/sources.json`](rules/sources.json) has its URL, a copy in the Internet Archive that shows the same figures where one could be made,
   and the phrases our monthly check looks for.
