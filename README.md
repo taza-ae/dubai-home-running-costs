@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://taza.ae/"><img src="img/cover.webp" alt="Dubai home running costs: DEWA electricity and water, sewerage and housing fees, Salik and parking, as data with their official sources. By Taza, taza.ae." width="100%"></a>
+  <a href="https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=readme-cover"><img src="img/cover.webp" alt="Dubai home running costs: DEWA electricity and water, sewerage and housing fees, Salik and parking, as data with their official sources. By Taza, taza.ae." width="100%"></a>
 </p>
 
 # Dubai home running costs
@@ -20,7 +20,7 @@ or since when. Here each figure is a record with its value, the date it applies 
 article or section, an archived copy of that source, and the date we last read it. Five bills worked out by the
 library match DEWA's own tariff calculator to the fils.
 
-[Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
 about the city.
 
 *This is information from public sources, not financial advice. Your bill is what DEWA, Salik, Parkin or your cooling
@@ -295,7 +295,7 @@ this work.
   month since 1940
 - [Dubai service charges vs rents](https://github.com/taza-ae/dubai-service-charges-vs-rents): how the two moved in
   the same apartment buildings, city lines from every base year
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-On the map at taza.ae: [what a service charge pays for](https://taza.ae/management/#mg-sc) ·
-[what buying in Dubai costs](https://taza.ae/buy/#bi-costs).
+On the map at taza.ae: [what a service charge pays for](https://taza.ae/management/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=readme#mg-sc) ·
+[what buying in Dubai costs](https://taza.ae/buy/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=readme#bi-costs).
