@@ -4,38 +4,38 @@
 <rect width="720" height="300" rx="12" fill="#0d2238"/>
 <text x="24" y="38" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="17" font-weight="600" fill="#eaf4f7">A sample month for a one-bedroom flat, AED</text>
 <text x="24" y="60" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#a9c3cf">Example inputs, not an average: 1,000 kWh in July, 400 in January, 12 m³ of water, rent AED 80,000 a year, 20 Salik trips</text>
-<rect x="24" y="80" width="12" height="12" rx="3" fill="#257de0"/>
+<rect x="24" y="80" width="12" height="12" rx="3" fill="#4C9BC9"/>
 <text x="41" y="90.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#d6e6ec">Housing fee</text>
-<rect x="142.2" y="80" width="12" height="12" rx="3" fill="#f47230"/>
+<rect x="142.2" y="80" width="12" height="12" rx="3" fill="#F0693F"/>
 <text x="159.2" y="90.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#d6e6ec">Salik</text>
-<rect x="217.2" y="80" width="12" height="12" rx="3" fill="#00b894"/>
+<rect x="217.2" y="80" width="12" height="12" rx="3" fill="#3FA796"/>
 <text x="234.2" y="90.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#d6e6ec">Sewerage fee</text>
-<rect x="342.6" y="80" width="12" height="12" rx="3" fill="#f2a600"/>
+<rect x="342.6" y="80" width="12" height="12" rx="3" fill="#8FC9D9"/>
 <text x="359.6" y="90.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#d6e6ec">Water</text>
-<rect x="417.6" y="80" width="12" height="12" rx="3" fill="#ee7fac"/>
+<rect x="417.6" y="80" width="12" height="12" rx="3" fill="#F0B44C"/>
 <text x="434.6" y="90.5" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="12.5" fill="#d6e6ec">Electricity</text>
 <text x="24" y="147.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#eaf4f7">July</text>
-<rect x="110.0" y="125" width="191.3" height="34" rx="4" fill="#257de0"><title>Housing fee: AED 333.33</title></rect>
+<rect x="110.0" y="125" width="191.3" height="34" rx="4" fill="#4C9BC9"><title>Housing fee: AED 333.33</title></rect>
 <text x="205.7" y="175" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">333</text>
-<rect x="303.3" y="125" width="71.1" height="34" rx="4" fill="#f47230"><title>Salik: AED 126.00</title></rect>
+<rect x="303.3" y="125" width="71.1" height="34" rx="4" fill="#F0693F"><title>Salik: AED 126.00</title></rect>
 <text x="338.9" y="175" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">126</text>
-<rect x="376.4" y="125" width="28.6" height="34" rx="4" fill="#00b894"><title>Sewerage fee: AED 52.79</title></rect>
+<rect x="376.4" y="125" width="28.6" height="34" rx="4" fill="#3FA796"><title>Sewerage fee: AED 52.79</title></rect>
 <text x="390.7" y="175" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">53</text>
-<rect x="407.0" y="125" width="65.4" height="34" rx="4" fill="#f2a600"><title>Water: AED 116.13</title></rect>
+<rect x="407.0" y="125" width="65.4" height="34" rx="4" fill="#8FC9D9"><title>Water: AED 116.13</title></rect>
 <text x="439.7" y="175" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">116</text>
-<rect x="474.4" y="125" width="179.7" height="34" rx="4" fill="#ee7fac"><title>Electricity: AED 309.75</title></rect>
+<rect x="474.4" y="125" width="179.7" height="34" rx="4" fill="#F0B44C"><title>Electricity: AED 309.75</title></rect>
 <text x="564.2" y="175" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">310</text>
 <text x="662.0" y="147.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#eaf4f7">938.00</text>
 <text x="24" y="227.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#eaf4f7">January</text>
-<rect x="110.0" y="205" width="191.3" height="34" rx="4" fill="#257de0"><title>Housing fee: AED 333.33</title></rect>
+<rect x="110.0" y="205" width="191.3" height="34" rx="4" fill="#4C9BC9"><title>Housing fee: AED 333.33</title></rect>
 <text x="205.7" y="255" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">333</text>
-<rect x="303.3" y="205" width="71.1" height="34" rx="4" fill="#f47230"><title>Salik: AED 126.00</title></rect>
+<rect x="303.3" y="205" width="71.1" height="34" rx="4" fill="#F0693F"><title>Salik: AED 126.00</title></rect>
 <text x="338.9" y="255" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">126</text>
-<rect x="376.4" y="205" width="28.6" height="34" rx="4" fill="#00b894"><title>Sewerage fee: AED 52.79</title></rect>
+<rect x="376.4" y="205" width="28.6" height="34" rx="4" fill="#3FA796"><title>Sewerage fee: AED 52.79</title></rect>
 <text x="390.7" y="255" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">53</text>
-<rect x="407.0" y="205" width="65.4" height="34" rx="4" fill="#f2a600"><title>Water: AED 116.13</title></rect>
+<rect x="407.0" y="205" width="65.4" height="34" rx="4" fill="#8FC9D9"><title>Water: AED 116.13</title></rect>
 <text x="439.7" y="255" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">116</text>
-<rect x="474.4" y="205" width="73.7" height="34" rx="4" fill="#ee7fac"><title>Electricity: AED 127.05</title></rect>
+<rect x="474.4" y="205" width="73.7" height="34" rx="4" fill="#F0B44C"><title>Electricity: AED 127.05</title></rect>
 <text x="511.2" y="255" text-anchor="middle" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" fill="#c3d6df">127</text>
 <text x="556.1" y="227.0" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#eaf4f7">755.30</text>
 <text x="24" y="286" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" fill="#a9c3cf">Source: Taza (https://taza.ae), dubai-home-running-costs</text>
