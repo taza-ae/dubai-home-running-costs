@@ -73,8 +73,7 @@ def rule(rule_id, on):
 
 ON = records["checked"].max()   # the day the sources of this release were read
 print("Rates in force on", ON)
-for rid in ("dm.sewerage_fee", "dewa.water_slabs"):
-    print(rid, records.loc[records["id"] == rid, ["value", "effective_from", "effective_to"]].to_string(index=False), sep="\n")
+records.loc[records["id"].isin(["dm.sewerage_fee", "dewa.water_slabs"]), ["id", "value", "effective_from", "effective_to"]]
 
 # %% [markdown]
 # Every record names its source and an archived copy:
