@@ -1,0 +1,44 @@
+# Once a month: opens every official source a script can read and lists pages that moved or no longer show the figure we
+# read, and the DEWA, Salik and Parkin pages that a person has to read again (MONTHLY-CHECK.md).
+# Findings become one GitHub issue for a person; no figure is changed automatically. The day and the outcome are committed
+# to last_check.json, so readers can see how fresh the comparison is.
+name: check sources
+on:
+  schedule:
+    - cron: "0 6 4 * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 tools/check_sources.py --report report.md --record
+      - name: Open or update the issue
+        if: hashFiles('report.md') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s report.md ]; then echo "nothing to report"; exit 0; fi
+          title="Monthly source check: pages to read again"
+          num=$(gh issue list --state open --search "$title in:title" --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue comment "$num" --body-file report.md
+          else
+            gh issue create --title "$title" --body-file report.md
+          fi
+      - name: Record the day of the check
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "Taza"
+          git config user.email "info@taza.ae"
+          git add last_check.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Record the monthly source check"
+          git pull --rebase origin main
+          git push

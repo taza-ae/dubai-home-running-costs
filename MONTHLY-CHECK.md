@@ -10,6 +10,9 @@ month, in an ordinary browser. It takes about ten minutes.
 python3 tools/check_sources.py
 ```
 
+The workflow `check sources` runs it on the 4th of every month and opens an issue with the pages that changed, could not be
+read or are due for a reading by hand. After reading, set `checked` in `rules/sources.json`.
+
 It re-reads the laws and the u.ae and Dubai Municipality pages and prints the pages to read by hand.
 
 ## 2. DEWA slab tariff
