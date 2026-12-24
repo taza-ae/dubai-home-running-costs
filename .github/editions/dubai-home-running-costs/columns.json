@@ -68,8 +68,8 @@
    "charging_hours": "Hours when parking is charged",
    "days": "Days when parking is charged",
    "duration_hours": "Length of stay in hours",
-   "non_peak_aed": "Fare outside peak hours, AED",
-   "peak_aed": "Fare in peak hours, AED"
+   "non_peak_aed": "Fare outside peak hours, AED with the 5% VAT charged since 1 June 2026",
+   "peak_aed": "Fare in peak hours, AED with the 5% VAT charged since 1 June 2026"
   }
  },
  "rta_parking_rates.csv": {

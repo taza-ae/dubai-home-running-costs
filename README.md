@@ -6,7 +6,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25319040.svg)](https://doi.org/10.5281/zenodo.25319040)
 
-What a home in Dubai costs to live in each month, as versioned data with the official page behind every figure:
+DEWA bill calculator data, the housing fee, sewerage fee, Salik and parking fees: what a home in Dubai costs to live in
+each month, as versioned data with the official page behind every figure:
 DEWA electricity and water tariffs with the monthly fuel surcharge since 2019, the Dubai Municipality sewerage and
 housing fees, Salik tolls, public parking tariffs with a decoder for zone codes such as `365C`, and what the
 regulator says a district cooling bill may contain. Two small libraries, Python and JavaScript, share one test suite.
@@ -38,11 +39,11 @@ provider charges; their own pages prevail. Check the source of a figure before y
 | Sewerage fee | 2 fils per imperial gallon of water in 2026, 2.8 fils from 1 January 2027 (1.5 in 2025, 1 before) | 2015, 2025 | [Decree 1/2015](https://dlp.dubai.gov.ae/Legislation%20Reference/2015/Decree%20No.%20%281%29%20of%202015.pdf), [Decree 47/2024](https://www.dm.gov.ae/documents/decree-no-47-of-2024-on-amendment-of-decree-no-1-of-2025-on-sewage-fee/) |
 | Housing fee | 5% of the yearly rent, billed in twelve parts with DEWA | | [u.ae](https://u.ae/en/information-and-services/moving-to-the-uae/leasing-a-property-in-the-uae), [Dubai Municipality](https://www.dm.gov.ae/dubai-municipality-services/) |
 | Salik | AED 6 at peak (Mon–Sat 06–10, 16–20), AED 4 off-peak and all Sunday, free 01–06; + 5% VAT; Ramadan timings | VAT from 1 June 2026 | [Salik variable toll rates](https://www.salik.ae/en/Toll-Gates/variable-toll-rates), [FAQ](https://www.salik.ae/en/support/FAQs) |
-| Public parking | fares of every zone letter by hours, peak and off-peak; paid Mon–Sat 08–22, peak 08–10 and 16–20 | 4 April 2025 | [Parkin](https://www.parkin.ae/variable-parking-tariff), [zones](https://www.parkin.ae/parking-information) |
+| Public parking | fares of every zone letter by hours, peak and off-peak; zones A to D paid Mon–Sat 08–22, peak 08–10 and 16–20 (zones W, N, V, M, MP and GP in Business Bay every day); + 5% VAT | 4 April 2025; VAT from 1 June 2026 | [Parkin](https://www.parkin.ae/variable-parking-tariff), [zones](https://www.parkin.ae/parking-information), [results, note 32](https://cms.parkin.ae/sites/default/files/2026-08/Parkin%20Q2%202026%20DFM%20+%20FS%20%5B13%20Aug%202026%5D%20ENG.pdf) |
 | Parking zone code | `365C` = Dubai Municipality community 365 + tariff C | | RTA and Dubai Municipality open data on [data.dubai](https://data.dubai/) |
 | District cooling | what a bill is based on and the eight charges the regulator may approve; no prices | 2021 | [Executive Council Resolution 6/2021](https://dlp.dubai.gov.ae/Legislation%20Reference/2021/Executive%20Council%20Resolution%20No.%20(6)%20of%202021%20Regulating%20the%20Provision%20of%20District.html), arts. 11–12 |
 
-31 records in [`rules/`](rules/), all in one flat table in [`records.csv`](records.csv), and five tables in
+32 records in [`rules/`](rules/), all in one flat table in [`records.csv`](records.csv), and five tables in
 [`tables/`](tables/):
 
 - [`dewa_fuel_surcharge.csv`](tables/dewa_fuel_surcharge.csv): the fuel surcharge on electricity and water for each
@@ -140,7 +141,7 @@ hrc.sewerage_fee(12)["amount"]                    # 52.79   in 2026; 73.91 from 
 hrc.housing_fee(55_000)["monthly"]                # 229.17
 hrc.salik_toll("2026-12-14T08:30")                # {'band': 'peak', 'toll': 6, 'vat': 0.3, 'total': 6.3, ...}
 hrc.parking_code("365N")["name_en"]               # 'AL QOUZ IND.SECOND'
-hrc.parking_fee("365C", 2, peak=True)             # 8.4
+hrc.parking_fee("365C", 2, peak=True)             # 8.4   with VAT; 8.0 on="2026-05-30", before it
 hrc.fuel_surcharge_history()[-1]                  # the latest month on record and the copy it was read from
 hrc.rule("dm.sewerage_fee")["sources"]            # where the figure comes from
 ```
@@ -179,7 +180,8 @@ The JSON alone is enough for any other language: [`records.csv`](records.csv), t
 - `salik_toll` is the toll for one crossing at a local time. Crossing Al Mamzar North and South, or Al Safa North and
   South, within an hour is charged once (in the data, not applied by the function). On public holidays and event days
   the Monday-to-Saturday rates apply: pass `holiday_or_event=True`; for Ramadan pass `ramadan=True`.
-- `parking_fee` answers only the durations Parkin lists for a zone. Parkin's figures include 5% VAT. Two figures on
+- `parking_fee` answers only the durations Parkin lists for a zone, with the 5% VAT charged since 1 June 2026. For a day
+  before that, pass `on=`: zones A to D and their premium forms are answered without VAT, back to 4 April 2025. Two figures on
   Parkin's page look like typing slips (zone Q 4 hours AED 12.5, zone X 4 hours AED 16.6); they are kept as published.
 - `monthly_costs` adds up the above for one month. Results are rounded half up to fils, and every function that
   depends on a date takes `on="YYYY-MM-DD"`.
@@ -204,9 +206,9 @@ The tables keep both as published.
 DEWA changes the fuel surcharge without notice, and DEWA, Salik and Parkin build their pages in the browser, so a
 script cannot read them. **Every month** a person reads them in a browser and compares the figures, following
 [MONTHLY-CHECK.md](MONTHLY-CHECK.md) (about ten minutes), and [`tools/check_sources.py`](tools/check_sources.py)
-re-reads the sources a script can open. Any change gets a new record or a new row in the fuel surcharge table, a line
+re-reads the sources a script can open; the outcome is in [`last_check.json`](last_check.json). Any change gets a new record or a new row in the fuel surcharge table, a line
 in [CHANGELOG.md](CHANGELOG.md) and a new release. The `checked` date of every record says when its source was last
-read. All sources were read for this release on 13 December 2026.
+read. The sources were read on 13 December 2026, those on parking VAT on 24 December 2026.
 
 If you see a figure that has changed before we do, please [open an issue](https://github.com/taza-ae/dubai-home-running-costs/issues)
 or write to info@taza.ae with the official link.

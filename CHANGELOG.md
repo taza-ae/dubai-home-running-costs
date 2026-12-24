@@ -5,6 +5,15 @@ The fuel surcharge of each month on record is in [tables/dewa_fuel_surcharge.csv
 
 ## Releases
 
+### v1.1.0 (24 December 2026)
+
+- New record `parkin.vat`: 5% VAT is charged on parking from 1 June 2026. The fares in `tables/parking_tariffs.csv`
+  include it, and the release before did not say since when.
+- `parking_fee` takes a date: `on="2026-05-30"` gives the fare without VAT for zones A to D and their premium forms.
+- The source check now runs once a month by itself, compares Parkin's standard fares with ours, says which pages wait for a
+  person and writes its outcome to `last_check.json`.
+- The sample-month chart uses the colours of the other Taza charts.
+
 ### v1.0.1 (17 December 2026)
 
 - First release archived on Zenodo, with a DOI. No change in the data.
@@ -28,6 +37,7 @@ JavaScript libraries with 37 shared test cases, five of them checked against DEW
 | Date | Record | Change | Source |
 |---|---|---|---|
 | 2027-01-01 | `dm.sewerage_fee` | 2.0 → 2.8 fils a gallon on public and DM private networks (scheduled). | Decree 47/2024, art. 1 |
+| 2026-06-01 | `parkin.vat` | 5% VAT added to parking fees: AED 4 → 4.20, AED 6 → 6.30. | Parkin, second quarter 2026 results, note 32 |
 | 2026-06-01 | `salik.vat` | 5% VAT added to Salik tolls: AED 6 → 6.30 at peak, 4 → 4.20 off-peak. | Salik variable toll rates and FAQ |
 | 2026-01-01 | `dm.sewerage_fee` | 1.5 → 2.0 fils a gallon. | Decree 47/2024, art. 1 |
 | 2025-05-23 | `dewa.*_meter_service_charge` | Meter service charges shown on DEWA's tariff page (first archived copy that shows them). | DEWA slab tariff, archived copies |
