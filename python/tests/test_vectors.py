@@ -43,6 +43,15 @@ class Vectors(unittest.TestCase):
             hrc.parking_code("ABC")
         with self.assertRaises(ValueError):
             hrc.parking_fee("B", 7.5)
+        with self.assertRaises(ValueError):
+            hrc.parking_fee("A", 1, on="2025-04-03")
+        with self.assertRaises(ValueError):
+            hrc.parking_fee("Q", 1, on="2026-05-30")  # its earlier fares are not on record
+
+    def test_vat_dates(self):
+        """Every record that adds VAT to tolls or parking has the day it started."""
+        for rid in ("salik.vat", "parkin.vat"):
+            self.assertEqual([r["effective_from"] for r in hrc.data["rules"] if r["id"] == rid], ["2026-06-01"])
 
     def test_fuel_history(self):
         rows = hrc.fuel_surcharge_history()

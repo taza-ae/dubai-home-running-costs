@@ -131,11 +131,20 @@ export function parkingCode(code) {
 }
 
 // Fare for a ticket of the given length in a zone ("AP", "B", or a full code like "365C").
-export function parkingFee(zone, hours, { peak = false } = {}) {
+const STANDARD = ["A", "AP", "B", "BP", "C", "CP", "D", "DP"];
+
+// The fare a driver pays on the date `on`: with 5% VAT from 1 June 2026, without it before.
+export function parkingFee(zone, hours, { peak = false, on = today() } = {}) {
   const letters = CODE.test(zone) ? parkingCode(zone).letters : zone.toUpperCase();
   const t = data.tables.parking_tariffs.find((x) => x.zone_letters === letters && Number(x.duration_hours) === Number(hours));
   if (!t) throw new Error(`Parkin lists no ${hours}-hour fare for zone ${letters}`);
-  return Number(peak ? t.peak_aed : t.non_peak_aed);
+  const fare = Number(peak ? t.peak_aed : t.non_peak_aed);
+  const first = (id) => data.rules.find((r) => r.id === id);
+  const vat = first("parkin.vat");
+  if (on >= vat.effective_from) return fare;
+  if (!STANDARD.includes(letters) || on < first("parkin.premium_peak_hour").effective_from)
+    throw new Error(`the fare of zone ${letters} on ${on} is not on record`);
+  return r2(fare / (1 + vat.value));
 }
 
 // One month of a home's running costs: DEWA electricity and water, sewerage fee, housing fee, Salik.

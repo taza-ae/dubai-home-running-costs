@@ -62,6 +62,7 @@
       "language": "English",
       "checked": "2026-12-13",
       "manual": true,
+      "read_every_days": 365,
       "archive": null,
       "archive_date": null,
       "check": [
@@ -199,6 +200,48 @@
         "Sundays and public holidays"
       ]
     },
+    "parkin_general_info": {
+      "title": "General parking information: the zone fares as plain text",
+      "publisher": "Parkin Company PJSC",
+      "url": "https://cms.parkin.ae/en/general-parking-information",
+      "doc_date": null,
+      "language": "English",
+      "checked": "2026-12-24",
+      "archive": null,
+      "archive_date": null,
+      "note": "The same fares as on the parking information page, on a page that a script can open. The monthly check reads the phrases below.",
+      "check": [
+        "Zone Code AP Time slot 8AM to 10PM Day slot Monday to Saturday",
+        "Cell 30 minutes 2.1 3.15 Cell 1 Hour 4.2 6.3 Cell 2 Hours 8.4 12.6",
+        "Cell 30 minutes 2.1 2.1 Cell 1 Hour 4.2 4.2 Cell 2 Hours 8.4 8.4",
+        "Cell 1 Hour 3.15 6.3 Cell 2 Hours 6.3 12.6 Cell 3 Hours 9.45 18.9",
+        "Cell 1 Hour 3.15 4.2 Cell 2 Hours 6.3 8.4 Cell 3 Hours 9.45 12.6",
+        "Cell 1 Hour 2.1 6.3 Cell 2 Hours 5.25 12.6 Cell 3 Hours 8.4 18.9",
+        "Cell 1 Hour 2.1 4.2 Cell 2 Hours 5.25 8.4 Cell 3 Hours 8.4 12.6",
+        "Cell 1 Hour 2.1 6.3 Cell 2 Hours 4.2 12.6 Cell 3 Hours 5.25 18.9",
+        "Cell 1 Hour 2.1 4.2 Cell 2 Hours 4.2 8.4 Cell 3 Hours 5.25 12.6"
+      ]
+    },
+    "parkin_results_q2_2026": {
+      "title": "Second quarter 2026 results and interim financial statements",
+      "publisher": "Parkin Company PJSC",
+      "url": "https://cms.parkin.ae/sites/default/files/2026-08/Parkin%20Q2%202026%20DFM%20+%20FS%20%5B13%20Aug%202026%5D%20ENG.pdf",
+      "doc_date": "2026-08-13",
+      "language": "English",
+      "checked": "2026-12-24",
+      "archive": null,
+      "archive_date": null
+    },
+    "parkin_press_vat": {
+      "title": "Press release: parking tariffs and VAT from 1 June 2026",
+      "publisher": "Parkin Company PJSC, carried by Zawya",
+      "url": "https://www.zawya.com/en/press-release/companies-news/parkin-aligns-parking-tariffs-with-uae-vat-requirements-effective-june-2026-337732",
+      "doc_date": "2026-05-22",
+      "language": "English",
+      "checked": "2026-12-24",
+      "archive": null,
+      "archive_date": null
+    },
     "parkin_zones": {
       "title": "Parking Information: SMS guide and parking zones info",
       "publisher": "Parkin Company PJSC",
@@ -224,6 +267,7 @@
       "language": "English and Arabic",
       "checked": "2026-12-13",
       "manual": true,
+      "read_every_days": 100,
       "archive": null,
       "archive_date": null,
       "check": [],
@@ -238,6 +282,7 @@
       "language": "English",
       "checked": "2026-12-13",
       "manual": true,
+      "read_every_days": 100,
       "archive": null,
       "archive_date": null,
       "check": [],
@@ -251,6 +296,7 @@
       "language": "English and Arabic",
       "checked": "2026-12-13",
       "manual": true,
+      "read_every_days": 100,
       "archive": null,
       "archive_date": null,
       "check": [],

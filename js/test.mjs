@@ -32,6 +32,8 @@ test("rule versions", () => {
   assert.throws(() => hrc.rule("salik.vat", "2026-05-31"));
   assert.throws(() => hrc.parkingCode("ABC"));
   assert.throws(() => hrc.parkingFee("B", 7.5));
+  assert.throws(() => hrc.parkingFee("A", 1, { on: "2025-04-03" }));
+  assert.throws(() => hrc.parkingFee("Q", 1, { on: "2026-05-30" }));
 });
 
 test("fuel surcharge history has a row a month with an archived copy", () => {

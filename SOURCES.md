@@ -114,6 +114,32 @@ Archive holds one that shows the same figures as the live page when we read it.
 - Last read: 2026-12-13, by a person in a browser
 - Backs: `parkin.charging_hours`, `parkin.premium_peak_hour`
 
+## General parking information: the zone fares as plain text
+
+- Publisher: Parkin Company PJSC
+- Address: <https://cms.parkin.ae/en/general-parking-information>
+- Language: English
+- Last read: 2026-12-24
+- Note: The same fares as on the parking information page, on a page that a script can open. The monthly check reads the phrases below.
+
+## Second quarter 2026 results and interim financial statements
+
+- Publisher: Parkin Company PJSC
+- Address: <https://cms.parkin.ae/sites/default/files/2026-08/Parkin%20Q2%202026%20DFM%20+%20FS%20%5B13%20Aug%202026%5D%20ENG.pdf>
+- Date: 2026-08-13
+- Language: English
+- Last read: 2026-12-24
+- Backs: `parkin.vat`
+
+## Press release: parking tariffs and VAT from 1 June 2026
+
+- Publisher: Parkin Company PJSC, carried by Zawya
+- Address: <https://www.zawya.com/en/press-release/companies-news/parkin-aligns-parking-tariffs-with-uae-vat-requirements-effective-june-2026-337732>
+- Date: 2026-05-22
+- Language: English
+- Last read: 2026-12-24
+- Backs: `parkin.vat`
+
 ## Parking Information: SMS guide and parking zones info
 
 - Publisher: Parkin Company PJSC
