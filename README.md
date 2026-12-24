@@ -288,12 +288,12 @@ this work.
 
 ## More open data from Taza
 
+- [UAE utility tariffs](https://github.com/taza-ae/uae-utility-tariffs): electricity and water rates of the seven
+  emirates side by side, with a bill function for Python and JavaScript
+- [Dubai road tolls and parking](https://github.com/taza-ae/dubai-salik-parkin): Salik tolls and public parking
+  tariffs as data, each with its source, with a calculator
 - [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
   comes back and when, with a calculator
-- [UAE fuel prices](https://github.com/taza-ae/uae-fuel-prices): petrol and diesel prices for every month since
-  August 2015, each with its source
-- [Dubai climate at home](https://github.com/taza-ae/dubai-climate): balcony evenings, hot nights and humidity by
-  month since 1940
 - [Dubai service charges vs rents](https://github.com/taza-ae/dubai-service-charges-vs-rents): how the two moved in
   the same apartment buildings, city lines from every base year
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
