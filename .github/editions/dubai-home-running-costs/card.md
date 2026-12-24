@@ -203,12 +203,12 @@ official link.
 
 - [UAE utility tariffs](https://github.com/taza-ae/uae-utility-tariffs): electricity and water rates of the seven
   emirates side by side, with a bill function for Python and JavaScript
+- [Dubai cooling costs](https://github.com/taza-ae/dubai-cooling-costs): what the heat adds to a home's electricity
+  bill, month by month, as an open model, with a calculator
 - [Dubai road tolls and parking](https://github.com/taza-ae/dubai-salik-parkin): Salik tolls and public parking
   tariffs as data, each with its source, with a calculator
 - [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
   comes back and when, with a calculator
-- [Dubai service charges vs rents](https://github.com/taza-ae/dubai-service-charges-vs-rents): how the two moved in
-  the same apartment buildings, city lines from every base year
 - [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 On the map at taza.ae: [what a service charge pays for](https://taza.ae/management/#mg-sc) ·
