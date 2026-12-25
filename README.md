@@ -21,8 +21,7 @@ or since when. Here each figure is a record with its value, the date it applies 
 article or section, an archived copy of that source, and the date we last read it. Five bills worked out by the
 library match DEWA's own tariff calculator to the fils.
 
-[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=readme) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools
-about the city.
+[Taza](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=readme): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 
 *This is information from public sources, not financial advice. Your bill is what DEWA, Salik, Parkin or your cooling
 provider charges; their own pages prevail. Check the source of a figure before you rely on it.*
@@ -287,6 +286,12 @@ As BibTeX:
 
 Details in [LICENSE.md](LICENSE.md) and [NOTICE](NOTICE). None of the authorities named here has reviewed or endorsed
 this work.
+
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-home-running-costs&utm_content=about)**
 
 ## More open data from Taza
 
