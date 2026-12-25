@@ -4,7 +4,7 @@
 # DEWA electricity and water tariffs, the fuel surcharge, the sewerage and housing fees, Salik and parking of Dubai as
 # data, each figure with its official source and the date it applies from. Made by [Taza](https://taza.ae/).
 #
-# [Taza](https://taza.ae/) is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+# [Taza](https://taza.ae/): the best map of Dubai property, open and free, with AI chat. Open data and tools from the people who know Dubai homes best.
 #
 # GitHub (with Python and JavaScript libraries): [taza-ae/dubai-home-running-costs](https://github.com/taza-ae/dubai-home-running-costs) ·
 # Map of Dubai home prices and rents: [taza.ae](https://taza.ae/)
